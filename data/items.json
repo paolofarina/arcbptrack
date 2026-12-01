@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-30T16:51:11.871Z",
+  "generatedAt": "2026-12-01T23:47:07.489Z",
   "source": {
     "provider": "MetaForge",
     "api": "https://metaforge.app/api/arc-raiders/items",
@@ -34138,14 +34138,14 @@
       "rawType": "Quick Use",
       "isPrimaryType": true,
       "hasBlueprint": true,
-      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20260919/9af66ed2b5b80b2445a3a8d8cad66676f055f3955c8ee90d5c05cac6f9dfd1d2.png",
-      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20260919/9af66ed2b5b80b2445a3a8d8cad66676f055f3955c8ee90d5c05cac6f9dfd1d2.png",
+      "imageRemote": "https://static.metaforge.app/arc-raiders/icons/powered-descender.webp",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/icons/powered-descender.webp",
       "blueprint": {
         "id": "powered-descender-blueprint",
         "name": "Powered Descender Blueprint",
         "rarity": "Epic",
         "type": "Quick Use",
-        "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20260919/9af66ed2b5b80b2445a3a8d8cad66676f055f3955c8ee90d5c05cac6f9dfd1d2.png",
+        "imageRemote": "https://static.metaforge.app/arc-raiders/icons/powered-descender.webp",
         "reward": null,
         "spawn": {
           "provider": "MetaForge",
@@ -34160,7 +34160,7 @@
           "id": "powered-descender",
           "name": "Powered Descender",
           "rarity": "Epic",
-          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20260919/9af66ed2b5b80b2445a3a8d8cad66676f055f3955c8ee90d5c05cac6f9dfd1d2.png"
+          "imageRemote": "https://static.metaforge.app/arc-raiders/icons/powered-descender.webp"
         }
       ],
       "spawn": {
@@ -34176,7 +34176,7 @@
         "itemId": "powered-descender",
         "itemType": "Quick Use"
       },
-      "image": "assets/items/powered-descender.png"
+      "image": "assets/items/powered-descender.webp"
     },
     {
       "id": "precision-gimbal",
@@ -43299,41 +43299,6 @@
       "image": "assets/items/study-armchair-res-armchair-01-a.png"
     },
     {
-      "id": "study-armchair-design-res-armchair-01-a",
-      "name": "Study Armchair Design",
-      "description": null,
-      "rarity": "Legendary",
-      "type": "Design",
-      "rawType": "Design",
-      "isPrimaryType": false,
-      "hasBlueprint": false,
-      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261030/eab3e05466f62a712a19814d463f2dd5b11c637eecd5f98ddc64cb39b0421426.png",
-      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261030/eab3e05466f62a712a19814d463f2dd5b11c637eecd5f98ddc64cb39b0421426.png",
-      "blueprint": null,
-      "variants": [
-        {
-          "id": "study-armchair-design-res-armchair-01-a",
-          "name": "Study Armchair Design",
-          "rarity": "Legendary",
-          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261030/eab3e05466f62a712a19814d463f2dd5b11c637eecd5f98ddc64cb39b0421426.png"
-        }
-      ],
-      "spawn": {
-        "provider": "MetaForge",
-        "lootArea": null,
-        "lootAreas": [],
-        "sources": [],
-        "locations": [],
-        "droppedBy": []
-      },
-      "source": {
-        "provider": "MetaForge",
-        "itemId": "study-armchair-design-res-armchair-01-a",
-        "itemType": "Design"
-      },
-      "image": "assets/items/study-armchair-design-res-armchair-01-a.png"
-    },
-    {
       "id": "study-armchair-design-res-sofa-01-y150-a",
       "name": "Study Armchair Design",
       "description": null,
@@ -43367,6 +43332,41 @@
         "itemType": "Design"
       },
       "image": "assets/items/study-armchair-design-res-sofa-01-y150-a.png"
+    },
+    {
+      "id": "study-armchair-design-res-armchair-01-a",
+      "name": "Study Armchair Design",
+      "description": null,
+      "rarity": "Legendary",
+      "type": "Design",
+      "rawType": "Design",
+      "isPrimaryType": false,
+      "hasBlueprint": false,
+      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261030/eab3e05466f62a712a19814d463f2dd5b11c637eecd5f98ddc64cb39b0421426.png",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261030/eab3e05466f62a712a19814d463f2dd5b11c637eecd5f98ddc64cb39b0421426.png",
+      "blueprint": null,
+      "variants": [
+        {
+          "id": "study-armchair-design-res-armchair-01-a",
+          "name": "Study Armchair Design",
+          "rarity": "Legendary",
+          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261030/eab3e05466f62a712a19814d463f2dd5b11c637eecd5f98ddc64cb39b0421426.png"
+        }
+      ],
+      "spawn": {
+        "provider": "MetaForge",
+        "lootArea": null,
+        "lootAreas": [],
+        "sources": [],
+        "locations": [],
+        "droppedBy": []
+      },
+      "source": {
+        "provider": "MetaForge",
+        "itemId": "study-armchair-design-res-armchair-01-a",
+        "itemType": "Design"
+      },
+      "image": "assets/items/study-armchair-design-res-armchair-01-a.png"
     },
     {
       "id": "study-ceiling-lamp",
