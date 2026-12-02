@@ -1,102 +1,18 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-25T08:52:16.042084+00:00",
+  "generatedAt": "2026-12-02T03:06:11.281090+00:00",
   "source": {
     "provider": "MetaForge",
     "endpoint": "https://metaforge.app/api/arc-raiders/weekly-trials"
   },
   "current": [
     {
-      "id": "weekly-trial:qLuwio4N:537757437:839389624",
-      "trialId": "qLuwio4N",
-      "name": "Damage Leapers",
-      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/damage-leapers.webp",
-      "localImage": "assets/weekly-trials/qLuwio4N.webp",
-      "guideLink": "https://metaforge.app/arc-raiders/damage-leapers",
-      "multiplier": 1.6,
-      "type": "Damage",
-      "mapNames": [],
-      "mapCondition": null,
-      "maps": [],
-      "windowStart": 1795521600,
-      "windowEnd": 1796119200
-    },
-    {
-      "id": "weekly-trial:XCtdUK33:528679721:839389624",
-      "trialId": "XCtdUK33",
-      "name": "Deal damage using Shotguns",
-      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/deal-damage-using-shotguns.webp",
-      "localImage": "assets/weekly-trials/XCtdUK33.webp",
-      "guideLink": "https://metaforge.app/arc-raiders/deal-damage-using-shotguns",
-      "multiplier": 1,
-      "type": "Damage",
-      "mapNames": [],
-      "mapCondition": null,
-      "maps": [],
-      "windowStart": 1795521600,
-      "windowEnd": 1796119200
-    },
-    {
-      "id": "weekly-trial:uuvThBYK:178196284:839389624",
-      "trialId": "uuvThBYK",
-      "name": "Destroy Leaper legs",
-      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/destroy-leaper-legs.webp",
-      "localImage": "assets/weekly-trials/uuvThBYK.webp",
-      "guideLink": "https://metaforge.app/arc-raiders/destroy-leaper-legs",
-      "multiplier": 500,
-      "type": "DestroyConstructablePart",
-      "mapNames": [],
-      "mapCondition": null,
-      "maps": [],
-      "windowStart": 1795521600,
-      "windowEnd": 1796119200
-    },
-    {
-      "id": "weekly-trial:hmll6eiA:763100549:839389624",
-      "trialId": "hmll6eiA",
-      "name": "Harvest plants",
-      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/harvest-plants.webp",
-      "localImage": "assets/weekly-trials/hmll6eiA.webp",
-      "guideLink": "https://metaforge.app/arc-raiders/harvest-plants",
-      "multiplier": 250,
-      "type": "Interact",
-      "mapNames": [],
-      "mapCondition": null,
-      "maps": [],
-      "windowStart": 1795521600,
-      "windowEnd": 1796119200
-    },
-    {
-      "id": "weekly-trial:P98bMGGa:845451580:839389624",
-      "trialId": "P98bMGGa",
-      "name": "Open containers in Railyard",
-      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/open-containers-in-railyard-on-pendola-pass.webp",
-      "localImage": "assets/weekly-trials/P98bMGGa.webp",
-      "guideLink": "https://metaforge.app/arc-raiders/open-containers-in-railyard",
-      "multiplier": 200,
-      "type": "Interact",
-      "mapNames": [
-        "Pendola Pass"
-      ],
-      "mapCondition": null,
-      "maps": [
-        {
-          "id": "pendola-pass",
-          "name": "Pendola Pass"
-        }
-      ],
-      "windowStart": 1795521600,
-      "windowEnd": 1796119200
-    }
-  ],
-  "upcoming": [
-    {
       "id": "weekly-trial:TPul6E4j:887803682:597303125",
       "trialId": "TPul6E4j",
       "name": "Deal Damage using Kettle",
       "image": "https://static.metaforge.app/arc-raiders/weekly-trials/deal-damage-using-kettle.webp",
       "localImage": "assets/weekly-trials/TPul6E4j.webp",
-      "guideLink": "",
+      "guideLink": "https://metaforge.app/arc-raiders/deal-damage-using-kettle",
       "multiplier": 1.5,
       "type": "Damage",
       "mapNames": [],
@@ -111,7 +27,7 @@
       "name": "Deal damage using single Bully Fragmenter",
       "image": "https://static.metaforge.app/arc-raiders/weekly-trials/deal-damage-using-single-bully-fragmenter.webp",
       "localImage": "assets/weekly-trials/Mi9lP1EU.webp",
-      "guideLink": "",
+      "guideLink": "https://metaforge.app/arc-raiders/deal-damage-using-single-bully-fragmenter",
       "multiplier": 10,
       "type": "MaxDamage",
       "mapNames": [],
@@ -141,7 +57,7 @@
       "name": "Open containers in Almatera Station",
       "image": "https://static.metaforge.app/arc-raiders/weekly-trials/open-containers-in-almatera-station-on-pendola-pass.webp",
       "localImage": "assets/weekly-trials/MFz5Ygqb.webp",
-      "guideLink": "",
+      "guideLink": "https://metaforge.app/arc-raiders/open-containers-in-almatera-station",
       "multiplier": 200,
       "type": "Interact",
       "mapNames": [
@@ -172,5 +88,6 @@
       "windowStart": 1796126400,
       "windowEnd": 1796724000
     }
-  ]
+  ],
+  "upcoming": []
 }
