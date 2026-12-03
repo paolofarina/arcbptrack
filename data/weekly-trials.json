@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T03:06:11.281090+00:00",
+  "generatedAt": "2026-12-03T07:51:46.770709+00:00",
   "source": {
     "provider": "MetaForge",
     "endpoint": "https://metaforge.app/api/arc-raiders/weekly-trials"
@@ -42,7 +42,7 @@
       "name": "Destroy Flying ARC",
       "image": "https://static.metaforge.app/arc-raiders/weekly-trials/destroy-flying-arc.webp",
       "localImage": "assets/weekly-trials/8W5ljZZA.webp",
-      "guideLink": "",
+      "guideLink": "https://metaforge.app/arc-raiders/destroy-flying-arc-how-to-get-the-best-score-in-arc-raiders-trials",
       "multiplier": 250,
       "type": "KillEnemy",
       "mapNames": [],
