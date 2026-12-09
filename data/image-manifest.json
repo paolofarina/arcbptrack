@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:38:10.578Z",
+  "generatedAt": "2026-12-09T18:55:00.532Z",
   "policy": "all families",
   "items": {
     "leviathans-crown-ship-model": {
@@ -498,6 +498,10 @@
       "source": "https://static.metaforge.app/arc-raiders/preview/20261007/1aa5ffca08a18263b04d7bb3422f0fd605d3bb53d04bb5a407f95cdc92906d0b.png",
       "file": "assets/items/anchor-outfit.png"
     },
+    "anchor-beard-facial-hair": {
+      "source": "https://static.metaforge.app/arc-raiders/preview/20261208/900408653e055b1da30c5eabdac85128f5ee9a4cae364be3a7cb125185a3ed8d.webp",
+      "file": "assets/items/anchor-beard-facial-hair.webp"
+    },
     "ancient-fort-security-code": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/3e427fa580c510970e66c3082a9e86fb77c248dbdbf63aaddc00fa52b60eaa72.png",
       "file": "assets/items/ancient-fort-security-code.png"
@@ -898,6 +902,10 @@
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/706bd146ec7b5a24d9d0e30303588531b32ec0d1a6dfdc0819a52b423936228e.png",
       "file": "assets/items/game-cosmetic-n860805204.png"
     },
+    "bell-bearer-raider-tool": {
+      "source": "https://static.metaforge.app/arc-raiders/preview/20261208/54b1e35ad64bf21d63ff01200fc1d229661eb0f411972458b2965d28029c6afb.webp",
+      "file": "assets/items/bell-bearer-raider-tool.webp"
+    },
     "bent-clothes-hanger": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/86340d246fa98b2f7af6223b4314d689930de63020e0bc2e2820975578284c47.png",
       "file": "assets/items/bent-clothes-hanger.png"
@@ -1214,6 +1222,10 @@
       "source": "https://static.metaforge.app/arc-raiders/preview/20261007/c17c88e496dc3df6216af6e9ba4266276f31c7895fe4218392d6566a070221b0.png",
       "file": "assets/items/cable-stripper.png"
     },
+    "caesar-cut-hair": {
+      "source": "https://static.metaforge.app/arc-raiders/preview/20261208/4f6dcb9a147c43e1b4df85246ccff6dfaf985a9649aaca871d369de68ad60188.webp",
+      "file": "assets/items/caesar-cut-hair.webp"
+    },
     "cafeteria-table": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20261010/furniture/T_UI_Icon_Outpost_Furniture_CafeteriaTable_01_A.png",
       "file": "assets/items/cafeteria-table.png"
@@ -1294,6 +1306,14 @@
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/81351600839978c3186febc8f73f8846e97c7293fc2648d8a4801de5bc4a95c8.png",
       "file": "assets/items/game-cosmetic-985805630.png"
     },
+    "cast-iron-stove": {
+      "source": "https://static.metaforge.app/arc-raiders/preview/20261208/596b13592a2fb81b284c5b1099212b3cf97e4c157d50d0217eb0823a66beac76.webp",
+      "file": "assets/items/cast-iron-stove.webp"
+    },
+    "cast-iron-stove-design": {
+      "source": "https://static.metaforge.app/arc-raiders/preview/20261208/596b13592a2fb81b284c5b1099212b3cf97e4c157d50d0217eb0823a66beac76.webp",
+      "file": "assets/items/cast-iron-stove-design.webp"
+    },
     "castaway-outfit": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/1f59903b5c789c6a91791592a48482156cead92649326c612e5757b3ee75ccb1.png",
       "file": "assets/items/castaway-outfit.png"
@@ -1373,6 +1393,10 @@
     "chemicals": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/2af08b347b7c2e1825f68781780dd06c6155806885ea301406a709def60f36d3.png",
       "file": "assets/items/chemicals.png"
+    },
+    "chicken-taunt-emote": {
+      "source": "https://static.metaforge.app/arc-raiders/preview/20261208/7928e7fa76bbc21cd4c2b585f576bbfa9d06f2d5ef0bc28f6faceeace2c15537.webp",
+      "file": "assets/items/chicken-taunt-emote.webp"
     },
     "choo-choo-emote": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20261007/e003a63eaa845a078fdcb57a944eb3592456d544e4d1b53cea04bb646b188f21.png",
@@ -1970,6 +1994,10 @@
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/476c55093685fd986e94981fa7220dff577c0fad220b97b52f03a87882ef6b87.png",
       "file": "assets/items/experimental-seed-sample.png"
     },
+    "expired-override-code": {
+      "source": "https://static.metaforge.app/arc-raiders/preview/20261208/31396dacab06bd1e34e135b0627bbc157cd804e2824e4378ad1051c48f499b5a.webp",
+      "file": "assets/items/expired-override-code.webp"
+    },
     "expired-pasta": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/1e14e9e18ab2cb4350ca97a2466c64bf41909732c65b29fd8724b2a1dec4e4ea.png",
       "file": "assets/items/expired-pasta.png"
@@ -2041,6 +2069,10 @@
     "extended-shotgun-mag-iii": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/eade70ed836f18d3d9d49cf96d654a0e81b8cbc0c4cfbcea83720833de06ff69.png",
       "file": "assets/items/extended-shotgun-mag-iii.png"
+    },
+    "exuvia-stencil": {
+      "source": "https://static.metaforge.app/arc-raiders/preview/20261208/98d023702b161b21a26eba05b49b98cf409dd98ed67f369226cc28c5c7a48b95.webp",
+      "file": "assets/items/exuvia-stencil.webp"
     },
     "game-cosmetic-n2034992061": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/4d3d6324d823aa387a44562ceab5e1160da00e5d71d355e9b5decbfd72a2a141.png",
@@ -2393,6 +2425,10 @@
     "game-cosmetic-203796977": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/4869c086705c4b54f73f9485051f6f55084ed4f41e5d5acab8800644bd5df580.png",
       "file": "assets/items/game-cosmetic-203796977.png"
+    },
+    "fulgurite-stencil": {
+      "source": "https://static.metaforge.app/arc-raiders/preview/20261208/22ce3643bbe3f7b94809a8da37aee77569f94c2962a13985338b234e5c256f3e.webp",
+      "file": "assets/items/fulgurite-stencil.webp"
     },
     "game-cosmetic-n766288644": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/fa9601aa02743a6d2954ea75ac166cf3adaaa20516a10378a48b97e5c0e7025c.png",
@@ -3330,6 +3366,10 @@
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/6ee1ccfd0cadce18734f40f7b6de300f172908f6fa70b72cc619eca805e777fc.png",
       "file": "assets/items/game-cosmetic-n389457683.png"
     },
+    "new-year-oil-lamp-backpack-charm": {
+      "source": "https://static.metaforge.app/arc-raiders/preview/20261208/ef12dd7f63633fe285377cc122e802fc088f8fead38f35a88b69354fdb6eb20a.webp",
+      "file": "assets/items/new-year-oil-lamp-backpack-charm.webp"
+    },
     "game-cosmetic-1483730433": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/6e458380e215783a2ed148675ab240f7886b8d594b5cece158daac73bd0e728c.png",
       "file": "assets/items/game-cosmetic-1483730433.png"
@@ -3418,6 +3458,14 @@
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/829ba5a01d5ff94ebe96a1babf610d8617215b85925f1314c7c6e0f64af96ae1.png",
       "file": "assets/items/origin-outfit.png"
     },
+    "ornate-cottage-sofa": {
+      "source": "https://static.metaforge.app/arc-raiders/preview/20261208/0c0b20f1d12a592026d7b535caaa152cdca8b5be60c6c145a3339468d6e5f909.webp",
+      "file": "assets/items/ornate-cottage-sofa.webp"
+    },
+    "ornate-cottage-sofa-design": {
+      "source": "https://static.metaforge.app/arc-raiders/preview/20261208/0c0b20f1d12a592026d7b535caaa152cdca8b5be60c6c145a3339468d6e5f909.webp",
+      "file": "assets/items/ornate-cottage-sofa-design.webp"
+    },
     "ornate-den-bed": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20261010/furniture/T_UI_Icon_Outpost_Furniture_RaiderDen_Bed_04.png",
       "file": "assets/items/ornate-den-bed.png"
@@ -3485,6 +3533,10 @@
     "game-cosmetic-1171633768": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/46c3a46fa7fe0795b219c5cadf5b77bf157b40724944a7417294569f530b6ec2.png",
       "file": "assets/items/game-cosmetic-1171633768.png"
+    },
+    "pat-on-shoulder-emote": {
+      "source": "https://static.metaforge.app/arc-raiders/preview/20261208/bf0948b08687fd9ce9641c27eeb7bc3a9be0030b3988c1b73d08699907b17cb8.webp",
+      "file": "assets/items/pat-on-shoulder-emote.webp"
     },
     "patchwork-outfit": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/ce4e447a5d0945370889cd0de13c1ee3ccf30a246a6596578b963258c951036a.png",
@@ -3861,6 +3913,14 @@
     "game-cosmetic-n1961476439": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/bfe0b1e37bc6369a48ff60d0f87a6936056a8f3f9bfcafc3864b2da7ae6c4fef.png",
       "file": "assets/items/game-cosmetic-n1961476439.png"
+    },
+    "ragno-outfit": {
+      "source": "https://static.metaforge.app/arc-raiders/preview/20261208/256e57d9ed4c7b7dc551913a24adc14c7d4464625d479dd4d4b2ce0f09d4d81f.webp",
+      "file": "assets/items/ragno-outfit.webp"
+    },
+    "ragno-helmet": {
+      "source": "https://static.metaforge.app/arc-raiders/preview/20261208/82667418b9b1225c28bb05200f7ee0d77ad75a8c37fab67ecb412bc433d7837f.webp",
+      "file": "assets/items/ragno-helmet.webp"
     },
     "raider-flag": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/40fee8a764df42f52563959a4d1326e61fa2c39e028143f7f1e65a9290d01941.png",
@@ -4286,6 +4346,10 @@
       "source": "https://static.metaforge.app/arc-raiders/preview/20261007/fad31a96e3ff6228ff380910b2515de250763ab01608ff7b30aab3c03f45163f.png",
       "file": "assets/items/sheet-metal.png"
     },
+    "shepherd-outfit": {
+      "source": "https://static.metaforge.app/arc-raiders/preview/20261208/f46c0360098eec10096d2140f7518b08b5ea7c9cfef2c480024198c5fc747c2f.webp",
+      "file": "assets/items/shepherd-outfit.webp"
+    },
     "sheriff-badge-backpack-charm": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20261007/2727b7e6925a8e9082700d3d8e174535e28b3df86826437237bce3c6c50c22ff.png",
       "file": "assets/items/sheriff-badge-backpack-charm.png"
@@ -4702,9 +4766,17 @@
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/f3426ccf14570cd8823771e669ad08dc3650e4464b51bf4a6071d6a1f3a2fada.png",
       "file": "assets/items/stitcher.png"
     },
+    "storm-hut-override-code": {
+      "source": "https://static.metaforge.app/arc-raiders/preview/20261208/5ba3eca386bd7b936253e55f1cfca998f64b24613e6ccac4195b073b9833fd10.webp",
+      "file": "assets/items/storm-hut-override-code.webp"
+    },
     "straw": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20261027/e0090bd9b4ea95430c18ff82789e2d263f9f7691e4787eab2ca66f6ae7e208fb.png",
       "file": "assets/items/straw.png"
+    },
+    "straw-ram-backpack-attachment": {
+      "source": "https://static.metaforge.app/arc-raiders/preview/20261208/9e7ce7560d6081fcc77b932d7da73ae1032c3ecacf55223317553704cad6344b.webp",
+      "file": "assets/items/straw-ram-backpack-attachment.webp"
     },
     "striker-outfit": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/fb68ff9ec9bed05a2dd5463d2367b052f191a26e4d9b9a4ae4739af69ac094a9.png",
@@ -4718,13 +4790,13 @@
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/abcd117d160094c3e6ba82031e3329aa18373a313ec7433431453c7d2acaf262.png",
       "file": "assets/items/game-cosmetic-n1378660176.png"
     },
-    "study-armchair-res-armchair-01-a": {
-      "source": "https://static.metaforge.app/arc-raiders/preview/20261030/eab3e05466f62a712a19814d463f2dd5b11c637eecd5f98ddc64cb39b0421426.png",
-      "file": "assets/items/study-armchair-res-armchair-01-a.png"
-    },
     "study-armchair": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20261007/04b92633a931d131142ac0b436d6dbdceb8e8ab1b57e42b6bfd2b668681c9d6d.png",
       "file": "assets/items/study-armchair.png"
+    },
+    "study-armchair-res-armchair-01-a": {
+      "source": "https://static.metaforge.app/arc-raiders/preview/20261030/eab3e05466f62a712a19814d463f2dd5b11c637eecd5f98ddc64cb39b0421426.png",
+      "file": "assets/items/study-armchair-res-armchair-01-a.png"
     },
     "study-armchair-design-res-armchair-01-a": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20261030/eab3e05466f62a712a19814d463f2dd5b11c637eecd5f98ddc64cb39b0421426.png",
@@ -5021,6 +5093,10 @@
     "game-cosmetic-2094056094": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/3ce134556056e0adecbcc1e8d1869dae4cfa4d386bf9b4188e5c34d764e58e5c.png",
       "file": "assets/items/game-cosmetic-2094056094.png"
+    },
+    "tiger-iron-stencil": {
+      "source": "https://static.metaforge.app/arc-raiders/preview/20261208/ab8c43673e13bb06a57f0bb342421b03cb0554a0f0bf375687796e08d6cfe87e.webp",
+      "file": "assets/items/tiger-iron-stencil.webp"
     },
     "toaster": {
       "source": "https://static.metaforge.app/arc-raiders/preview/20260919/af37007836a4511f74ef86d4639975b8465f6d0e59fbf1aeab91ae8540f979b8.png",

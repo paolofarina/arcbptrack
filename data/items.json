@@ -1,45 +1,45 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-08T16:38:10.643Z",
+  "generatedAt": "2026-12-09T18:55:03.229Z",
   "source": {
     "provider": "MetaForge",
     "api": "https://metaforge.app/api/arc-raiders/items",
     "attribution": "https://metaforge.app/arc-raiders"
   },
   "summary": {
-    "totalRawRecords": 1519,
-    "totalItemRecords": 1427,
-    "totalFamilies": 1362,
+    "totalRawRecords": 1538,
+    "totalItemRecords": 1446,
+    "totalFamilies": 1381,
     "collapsedWeaponRecords": 66,
     "withBlueprint": 92,
-    "withoutBlueprint": 1270,
+    "withoutBlueprint": 1289,
     "rawBlueprintRecords": 92,
     "byRarity": {
-      "Legendary": 32,
-      "Epic": 115,
+      "Legendary": 35,
+      "Epic": 119,
       "Uncommon": 180,
-      "Rare": 224,
+      "Rare": 225,
       "Common": 161,
-      "Unknown": 556,
+      "Unknown": 567,
       "Amplified": 94
     },
     "byType": {
       "Trinket": 95,
-      "Outfits": 89,
-      "Cosmetic": 421,
+      "Outfits": 91,
+      "Cosmetic": 429,
       "Quick Use": 48,
       "Research": 15,
       "Material": 67,
       "Nature": 13,
       "Recyclable": 136,
-      "Furniture": 101,
-      "Design": 101,
+      "Furniture": 103,
+      "Design": 103,
       "Weapon": 115,
-      "Key": 44,
+      "Key": 46,
       "Mod": 38,
       "Research Item": 5,
       "Grenade": 23,
-      "Stencil": 18,
+      "Stencil": 21,
       "Misc": 6,
       "Augment": 16,
       "Quest Item": 1,
@@ -57,16 +57,16 @@
     ],
     "otherTypes": {
       "Trinket": 95,
-      "Outfits": 89,
-      "Cosmetic": 421,
+      "Outfits": 91,
+      "Cosmetic": 429,
       "Research": 15,
       "Nature": 13,
       "Recyclable": 136,
-      "Furniture": 101,
-      "Design": 101,
-      "Key": 44,
+      "Furniture": 103,
+      "Design": 103,
+      "Key": 46,
       "Research Item": 5,
-      "Stencil": 18,
+      "Stencil": 21,
       "Misc": 6,
       "Quest Item": 1,
       "Ammunition": 6,
@@ -4454,6 +4454,41 @@
       "image": "assets/items/anchor-outfit.png"
     },
     {
+      "id": "anchor-beard-facial-hair",
+      "name": "Anchor Beard (Facial Hair)",
+      "description": null,
+      "rarity": "Unknown",
+      "type": "Cosmetic",
+      "rawType": "Cosmetic",
+      "isPrimaryType": false,
+      "hasBlueprint": false,
+      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/900408653e055b1da30c5eabdac85128f5ee9a4cae364be3a7cb125185a3ed8d.webp",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/900408653e055b1da30c5eabdac85128f5ee9a4cae364be3a7cb125185a3ed8d.webp",
+      "blueprint": null,
+      "variants": [
+        {
+          "id": "anchor-beard-facial-hair",
+          "name": "Anchor Beard (Facial Hair)",
+          "rarity": "Unknown",
+          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/900408653e055b1da30c5eabdac85128f5ee9a4cae364be3a7cb125185a3ed8d.webp"
+        }
+      ],
+      "spawn": {
+        "provider": "MetaForge",
+        "lootArea": null,
+        "lootAreas": [],
+        "sources": [],
+        "locations": [],
+        "droppedBy": []
+      },
+      "source": {
+        "provider": "MetaForge",
+        "itemId": "anchor-beard-facial-hair",
+        "itemType": "Cosmetic"
+      },
+      "image": "assets/items/anchor-beard-facial-hair.webp"
+    },
+    {
       "id": "ancient-fort-security-code",
       "name": "Ancient Fort Security Code",
       "description": "Temporary security code to unlock the main gate.",
@@ -8144,6 +8179,41 @@
       "image": "assets/items/game-cosmetic-n860805204.png"
     },
     {
+      "id": "bell-bearer-raider-tool",
+      "name": "Bell Bearer (Raider Tool)",
+      "description": null,
+      "rarity": "Unknown",
+      "type": "Cosmetic",
+      "rawType": "Cosmetic",
+      "isPrimaryType": false,
+      "hasBlueprint": false,
+      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/54b1e35ad64bf21d63ff01200fc1d229661eb0f411972458b2965d28029c6afb.webp",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/54b1e35ad64bf21d63ff01200fc1d229661eb0f411972458b2965d28029c6afb.webp",
+      "blueprint": null,
+      "variants": [
+        {
+          "id": "bell-bearer-raider-tool",
+          "name": "Bell Bearer (Raider Tool)",
+          "rarity": "Unknown",
+          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/54b1e35ad64bf21d63ff01200fc1d229661eb0f411972458b2965d28029c6afb.webp"
+        }
+      ],
+      "spawn": {
+        "provider": "MetaForge",
+        "lootArea": null,
+        "lootAreas": [],
+        "sources": [],
+        "locations": [],
+        "droppedBy": []
+      },
+      "source": {
+        "provider": "MetaForge",
+        "itemId": "bell-bearer-raider-tool",
+        "itemType": "Cosmetic"
+      },
+      "image": "assets/items/bell-bearer-raider-tool.webp"
+    },
+    {
       "id": "bent-clothes-hanger",
       "name": "Bent Clothes Hanger",
       "description": "If you encounter a matching set, consider yourself lucky.",
@@ -11089,6 +11159,41 @@
       "image": "assets/items/cable-stripper.png"
     },
     {
+      "id": "caesar-cut-hair",
+      "name": "Caesar Cut (Hair)",
+      "description": null,
+      "rarity": "Unknown",
+      "type": "Cosmetic",
+      "rawType": "Cosmetic",
+      "isPrimaryType": false,
+      "hasBlueprint": false,
+      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/4f6dcb9a147c43e1b4df85246ccff6dfaf985a9649aaca871d369de68ad60188.webp",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/4f6dcb9a147c43e1b4df85246ccff6dfaf985a9649aaca871d369de68ad60188.webp",
+      "blueprint": null,
+      "variants": [
+        {
+          "id": "caesar-cut-hair",
+          "name": "Caesar Cut (Hair)",
+          "rarity": "Unknown",
+          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/4f6dcb9a147c43e1b4df85246ccff6dfaf985a9649aaca871d369de68ad60188.webp"
+        }
+      ],
+      "spawn": {
+        "provider": "MetaForge",
+        "lootArea": null,
+        "lootAreas": [],
+        "sources": [],
+        "locations": [],
+        "droppedBy": []
+      },
+      "source": {
+        "provider": "MetaForge",
+        "itemId": "caesar-cut-hair",
+        "itemType": "Cosmetic"
+      },
+      "image": "assets/items/caesar-cut-hair.webp"
+    },
+    {
       "id": "cafeteria-table",
       "name": "Cafeteria Table",
       "description": null,
@@ -11831,6 +11936,76 @@
       "image": "assets/items/game-cosmetic-985805630.png"
     },
     {
+      "id": "cast-iron-stove",
+      "name": "Cast Iron Stove",
+      "description": null,
+      "rarity": "Legendary",
+      "type": "Furniture",
+      "rawType": "Furniture",
+      "isPrimaryType": false,
+      "hasBlueprint": false,
+      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/596b13592a2fb81b284c5b1099212b3cf97e4c157d50d0217eb0823a66beac76.webp",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/596b13592a2fb81b284c5b1099212b3cf97e4c157d50d0217eb0823a66beac76.webp",
+      "blueprint": null,
+      "variants": [
+        {
+          "id": "cast-iron-stove",
+          "name": "Cast Iron Stove",
+          "rarity": "Legendary",
+          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/596b13592a2fb81b284c5b1099212b3cf97e4c157d50d0217eb0823a66beac76.webp"
+        }
+      ],
+      "spawn": {
+        "provider": "MetaForge",
+        "lootArea": null,
+        "lootAreas": [],
+        "sources": [],
+        "locations": [],
+        "droppedBy": []
+      },
+      "source": {
+        "provider": "MetaForge",
+        "itemId": "cast-iron-stove",
+        "itemType": "Furniture"
+      },
+      "image": "assets/items/cast-iron-stove.webp"
+    },
+    {
+      "id": "cast-iron-stove-design",
+      "name": "Cast Iron Stove Design",
+      "description": null,
+      "rarity": "Legendary",
+      "type": "Design",
+      "rawType": "Design",
+      "isPrimaryType": false,
+      "hasBlueprint": false,
+      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/596b13592a2fb81b284c5b1099212b3cf97e4c157d50d0217eb0823a66beac76.webp",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/596b13592a2fb81b284c5b1099212b3cf97e4c157d50d0217eb0823a66beac76.webp",
+      "blueprint": null,
+      "variants": [
+        {
+          "id": "cast-iron-stove-design",
+          "name": "Cast Iron Stove Design",
+          "rarity": "Legendary",
+          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/596b13592a2fb81b284c5b1099212b3cf97e4c157d50d0217eb0823a66beac76.webp"
+        }
+      ],
+      "spawn": {
+        "provider": "MetaForge",
+        "lootArea": null,
+        "lootAreas": [],
+        "sources": [],
+        "locations": [],
+        "droppedBy": []
+      },
+      "source": {
+        "provider": "MetaForge",
+        "itemId": "cast-iron-stove-design",
+        "itemType": "Design"
+      },
+      "image": "assets/items/cast-iron-stove-design.webp"
+    },
+    {
       "id": "castaway-outfit",
       "name": "Castaway (Outfit)",
       "description": null,
@@ -12533,6 +12708,41 @@
         "itemType": "Basic Material"
       },
       "image": "assets/items/chemicals.png"
+    },
+    {
+      "id": "chicken-taunt-emote",
+      "name": "Chicken Taunt (Emote)",
+      "description": null,
+      "rarity": "Unknown",
+      "type": "Cosmetic",
+      "rawType": "Cosmetic",
+      "isPrimaryType": false,
+      "hasBlueprint": false,
+      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/7928e7fa76bbc21cd4c2b585f576bbfa9d06f2d5ef0bc28f6faceeace2c15537.webp",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/7928e7fa76bbc21cd4c2b585f576bbfa9d06f2d5ef0bc28f6faceeace2c15537.webp",
+      "blueprint": null,
+      "variants": [
+        {
+          "id": "chicken-taunt-emote",
+          "name": "Chicken Taunt (Emote)",
+          "rarity": "Unknown",
+          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/7928e7fa76bbc21cd4c2b585f576bbfa9d06f2d5ef0bc28f6faceeace2c15537.webp"
+        }
+      ],
+      "spawn": {
+        "provider": "MetaForge",
+        "lootArea": null,
+        "lootAreas": [],
+        "sources": [],
+        "locations": [],
+        "droppedBy": []
+      },
+      "source": {
+        "provider": "MetaForge",
+        "itemId": "chicken-taunt-emote",
+        "itemType": "Cosmetic"
+      },
+      "image": "assets/items/chicken-taunt-emote.webp"
     },
     {
       "id": "choo-choo-emote",
@@ -17998,6 +18208,41 @@
       "image": "assets/items/experimental-seed-sample.png"
     },
     {
+      "id": "expired-override-code",
+      "name": "Expired Override Code",
+      "description": "An expired override code. No longer works.",
+      "rarity": "Unknown",
+      "type": "Key",
+      "rawType": "Key",
+      "isPrimaryType": false,
+      "hasBlueprint": false,
+      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/31396dacab06bd1e34e135b0627bbc157cd804e2824e4378ad1051c48f499b5a.webp",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/31396dacab06bd1e34e135b0627bbc157cd804e2824e4378ad1051c48f499b5a.webp",
+      "blueprint": null,
+      "variants": [
+        {
+          "id": "expired-override-code",
+          "name": "Expired Override Code",
+          "rarity": "Unknown",
+          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/31396dacab06bd1e34e135b0627bbc157cd804e2824e4378ad1051c48f499b5a.webp"
+        }
+      ],
+      "spawn": {
+        "provider": "MetaForge",
+        "lootArea": null,
+        "lootAreas": [],
+        "sources": [],
+        "locations": [],
+        "droppedBy": []
+      },
+      "source": {
+        "provider": "MetaForge",
+        "itemId": "expired-override-code",
+        "itemType": "Key"
+      },
+      "image": "assets/items/expired-override-code.webp"
+    },
+    {
       "id": "expired-pasta",
       "name": "Expired Pasta",
       "description": "Way pasta its prime.",
@@ -18758,6 +19003,41 @@
         "itemType": "Modification"
       },
       "image": "assets/items/extended-shotgun-mag-iii.png"
+    },
+    {
+      "id": "exuvia-stencil",
+      "name": "Exuvia Stencil",
+      "description": null,
+      "rarity": "Legendary",
+      "type": "Stencil",
+      "rawType": "Stencil",
+      "isPrimaryType": false,
+      "hasBlueprint": false,
+      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/98d023702b161b21a26eba05b49b98cf409dd98ed67f369226cc28c5c7a48b95.webp",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/98d023702b161b21a26eba05b49b98cf409dd98ed67f369226cc28c5c7a48b95.webp",
+      "blueprint": null,
+      "variants": [
+        {
+          "id": "exuvia-stencil",
+          "name": "Exuvia Stencil",
+          "rarity": "Legendary",
+          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/98d023702b161b21a26eba05b49b98cf409dd98ed67f369226cc28c5c7a48b95.webp"
+        }
+      ],
+      "spawn": {
+        "provider": "MetaForge",
+        "lootArea": null,
+        "lootAreas": [],
+        "sources": [],
+        "locations": [],
+        "droppedBy": []
+      },
+      "source": {
+        "provider": "MetaForge",
+        "itemId": "exuvia-stencil",
+        "itemType": "Stencil"
+      },
+      "image": "assets/items/exuvia-stencil.webp"
     },
     {
       "id": "game-cosmetic-n2034992061",
@@ -21900,6 +22180,41 @@
         "itemType": "Cosmetic"
       },
       "image": "assets/items/game-cosmetic-203796977.png"
+    },
+    {
+      "id": "fulgurite-stencil",
+      "name": "Fulgurite Stencil",
+      "description": null,
+      "rarity": "Epic",
+      "type": "Stencil",
+      "rawType": "Stencil",
+      "isPrimaryType": false,
+      "hasBlueprint": false,
+      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/22ce3643bbe3f7b94809a8da37aee77569f94c2962a13985338b234e5c256f3e.webp",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/22ce3643bbe3f7b94809a8da37aee77569f94c2962a13985338b234e5c256f3e.webp",
+      "blueprint": null,
+      "variants": [
+        {
+          "id": "fulgurite-stencil",
+          "name": "Fulgurite Stencil",
+          "rarity": "Epic",
+          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/22ce3643bbe3f7b94809a8da37aee77569f94c2962a13985338b234e5c256f3e.webp"
+        }
+      ],
+      "spawn": {
+        "provider": "MetaForge",
+        "lootArea": null,
+        "lootAreas": [],
+        "sources": [],
+        "locations": [],
+        "droppedBy": []
+      },
+      "source": {
+        "provider": "MetaForge",
+        "itemId": "fulgurite-stencil",
+        "itemType": "Stencil"
+      },
+      "image": "assets/items/fulgurite-stencil.webp"
     },
     {
       "id": "game-cosmetic-n766288644",
@@ -30512,6 +30827,41 @@
       "image": "assets/items/game-cosmetic-n389457683.png"
     },
     {
+      "id": "new-year-oil-lamp-backpack-charm",
+      "name": "New Year Oil Lamp (Backpack Charm)",
+      "description": null,
+      "rarity": "Unknown",
+      "type": "Cosmetic",
+      "rawType": "Cosmetic",
+      "isPrimaryType": false,
+      "hasBlueprint": false,
+      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/ef12dd7f63633fe285377cc122e802fc088f8fead38f35a88b69354fdb6eb20a.webp",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/ef12dd7f63633fe285377cc122e802fc088f8fead38f35a88b69354fdb6eb20a.webp",
+      "blueprint": null,
+      "variants": [
+        {
+          "id": "new-year-oil-lamp-backpack-charm",
+          "name": "New Year Oil Lamp (Backpack Charm)",
+          "rarity": "Unknown",
+          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/ef12dd7f63633fe285377cc122e802fc088f8fead38f35a88b69354fdb6eb20a.webp"
+        }
+      ],
+      "spawn": {
+        "provider": "MetaForge",
+        "lootArea": null,
+        "lootAreas": [],
+        "sources": [],
+        "locations": [],
+        "droppedBy": []
+      },
+      "source": {
+        "provider": "MetaForge",
+        "itemId": "new-year-oil-lamp-backpack-charm",
+        "itemType": "Cosmetic"
+      },
+      "image": "assets/items/new-year-oil-lamp-backpack-charm.webp"
+    },
+    {
       "id": "game-cosmetic-1483730433",
       "name": "No (Emote)",
       "description": null,
@@ -31288,6 +31638,76 @@
       "image": "assets/items/origin-outfit.png"
     },
     {
+      "id": "ornate-cottage-sofa",
+      "name": "Ornate Cottage Sofa",
+      "description": null,
+      "rarity": "Epic",
+      "type": "Furniture",
+      "rawType": "Furniture",
+      "isPrimaryType": false,
+      "hasBlueprint": false,
+      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/0c0b20f1d12a592026d7b535caaa152cdca8b5be60c6c145a3339468d6e5f909.webp",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/0c0b20f1d12a592026d7b535caaa152cdca8b5be60c6c145a3339468d6e5f909.webp",
+      "blueprint": null,
+      "variants": [
+        {
+          "id": "ornate-cottage-sofa",
+          "name": "Ornate Cottage Sofa",
+          "rarity": "Epic",
+          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/0c0b20f1d12a592026d7b535caaa152cdca8b5be60c6c145a3339468d6e5f909.webp"
+        }
+      ],
+      "spawn": {
+        "provider": "MetaForge",
+        "lootArea": null,
+        "lootAreas": [],
+        "sources": [],
+        "locations": [],
+        "droppedBy": []
+      },
+      "source": {
+        "provider": "MetaForge",
+        "itemId": "ornate-cottage-sofa",
+        "itemType": "Furniture"
+      },
+      "image": "assets/items/ornate-cottage-sofa.webp"
+    },
+    {
+      "id": "ornate-cottage-sofa-design",
+      "name": "Ornate Cottage Sofa Design",
+      "description": null,
+      "rarity": "Epic",
+      "type": "Design",
+      "rawType": "Design",
+      "isPrimaryType": false,
+      "hasBlueprint": false,
+      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/0c0b20f1d12a592026d7b535caaa152cdca8b5be60c6c145a3339468d6e5f909.webp",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/0c0b20f1d12a592026d7b535caaa152cdca8b5be60c6c145a3339468d6e5f909.webp",
+      "blueprint": null,
+      "variants": [
+        {
+          "id": "ornate-cottage-sofa-design",
+          "name": "Ornate Cottage Sofa Design",
+          "rarity": "Epic",
+          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/0c0b20f1d12a592026d7b535caaa152cdca8b5be60c6c145a3339468d6e5f909.webp"
+        }
+      ],
+      "spawn": {
+        "provider": "MetaForge",
+        "lootArea": null,
+        "lootAreas": [],
+        "sources": [],
+        "locations": [],
+        "droppedBy": []
+      },
+      "source": {
+        "provider": "MetaForge",
+        "itemId": "ornate-cottage-sofa-design",
+        "itemType": "Design"
+      },
+      "image": "assets/items/ornate-cottage-sofa-design.webp"
+    },
+    {
       "id": "ornate-den-bed",
       "name": "Ornate Den Bed",
       "description": null,
@@ -31929,6 +32349,41 @@
         "itemType": "Cosmetic"
       },
       "image": "assets/items/game-cosmetic-1171633768.png"
+    },
+    {
+      "id": "pat-on-shoulder-emote",
+      "name": "Pat On Shoulder (Emote)",
+      "description": null,
+      "rarity": "Unknown",
+      "type": "Cosmetic",
+      "rawType": "Cosmetic",
+      "isPrimaryType": false,
+      "hasBlueprint": false,
+      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/bf0948b08687fd9ce9641c27eeb7bc3a9be0030b3988c1b73d08699907b17cb8.webp",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/bf0948b08687fd9ce9641c27eeb7bc3a9be0030b3988c1b73d08699907b17cb8.webp",
+      "blueprint": null,
+      "variants": [
+        {
+          "id": "pat-on-shoulder-emote",
+          "name": "Pat On Shoulder (Emote)",
+          "rarity": "Unknown",
+          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/bf0948b08687fd9ce9641c27eeb7bc3a9be0030b3988c1b73d08699907b17cb8.webp"
+        }
+      ],
+      "spawn": {
+        "provider": "MetaForge",
+        "lootArea": null,
+        "lootAreas": [],
+        "sources": [],
+        "locations": [],
+        "droppedBy": []
+      },
+      "source": {
+        "provider": "MetaForge",
+        "itemId": "pat-on-shoulder-emote",
+        "itemType": "Cosmetic"
+      },
+      "image": "assets/items/pat-on-shoulder-emote.webp"
     },
     {
       "id": "patchwork-outfit",
@@ -35296,6 +35751,76 @@
         "itemType": "Cosmetic"
       },
       "image": "assets/items/game-cosmetic-n1961476439.png"
+    },
+    {
+      "id": "ragno-outfit",
+      "name": "Ragno (Outfit)",
+      "description": null,
+      "rarity": "Unknown",
+      "type": "Outfits",
+      "rawType": "Outfits",
+      "isPrimaryType": false,
+      "hasBlueprint": false,
+      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/256e57d9ed4c7b7dc551913a24adc14c7d4464625d479dd4d4b2ce0f09d4d81f.webp",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/256e57d9ed4c7b7dc551913a24adc14c7d4464625d479dd4d4b2ce0f09d4d81f.webp",
+      "blueprint": null,
+      "variants": [
+        {
+          "id": "ragno-outfit",
+          "name": "Ragno (Outfit)",
+          "rarity": "Unknown",
+          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/256e57d9ed4c7b7dc551913a24adc14c7d4464625d479dd4d4b2ce0f09d4d81f.webp"
+        }
+      ],
+      "spawn": {
+        "provider": "MetaForge",
+        "lootArea": null,
+        "lootAreas": [],
+        "sources": [],
+        "locations": [],
+        "droppedBy": []
+      },
+      "source": {
+        "provider": "MetaForge",
+        "itemId": "ragno-outfit",
+        "itemType": "Outfits"
+      },
+      "image": "assets/items/ragno-outfit.webp"
+    },
+    {
+      "id": "ragno-helmet",
+      "name": "Ragno Helmet (Scrappy Outfit)",
+      "description": null,
+      "rarity": "Unknown",
+      "type": "Cosmetic",
+      "rawType": "Cosmetic",
+      "isPrimaryType": false,
+      "hasBlueprint": false,
+      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/82667418b9b1225c28bb05200f7ee0d77ad75a8c37fab67ecb412bc433d7837f.webp",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/82667418b9b1225c28bb05200f7ee0d77ad75a8c37fab67ecb412bc433d7837f.webp",
+      "blueprint": null,
+      "variants": [
+        {
+          "id": "ragno-helmet",
+          "name": "Ragno Helmet (Scrappy Outfit)",
+          "rarity": "Unknown",
+          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/82667418b9b1225c28bb05200f7ee0d77ad75a8c37fab67ecb412bc433d7837f.webp"
+        }
+      ],
+      "spawn": {
+        "provider": "MetaForge",
+        "lootArea": null,
+        "lootAreas": [],
+        "sources": [],
+        "locations": [],
+        "droppedBy": []
+      },
+      "source": {
+        "provider": "MetaForge",
+        "itemId": "ragno-helmet",
+        "itemType": "Cosmetic"
+      },
+      "image": "assets/items/ragno-helmet.webp"
     },
     {
       "id": "raider-flag",
@@ -39204,6 +39729,41 @@
       "image": "assets/items/sheet-metal.png"
     },
     {
+      "id": "shepherd-outfit",
+      "name": "Shepherd (Outfit)",
+      "description": null,
+      "rarity": "Unknown",
+      "type": "Outfits",
+      "rawType": "Outfits",
+      "isPrimaryType": false,
+      "hasBlueprint": false,
+      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/f46c0360098eec10096d2140f7518b08b5ea7c9cfef2c480024198c5fc747c2f.webp",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/f46c0360098eec10096d2140f7518b08b5ea7c9cfef2c480024198c5fc747c2f.webp",
+      "blueprint": null,
+      "variants": [
+        {
+          "id": "shepherd-outfit",
+          "name": "Shepherd (Outfit)",
+          "rarity": "Unknown",
+          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/f46c0360098eec10096d2140f7518b08b5ea7c9cfef2c480024198c5fc747c2f.webp"
+        }
+      ],
+      "spawn": {
+        "provider": "MetaForge",
+        "lootArea": null,
+        "lootAreas": [],
+        "sources": [],
+        "locations": [],
+        "droppedBy": []
+      },
+      "source": {
+        "provider": "MetaForge",
+        "itemId": "shepherd-outfit",
+        "itemType": "Outfits"
+      },
+      "image": "assets/items/shepherd-outfit.webp"
+    },
+    {
       "id": "sheriff-badge-backpack-charm",
       "name": "Sheriff Badge (Backpack Charm)",
       "description": null,
@@ -43089,6 +43649,41 @@
       "image": "assets/items/stitcher.png"
     },
     {
+      "id": "storm-hut-override-code",
+      "name": "Storm Hut Override Code",
+      "description": "An emergency override code that opens locked Storm Huts.",
+      "rarity": "Rare",
+      "type": "Key",
+      "rawType": "Key",
+      "isPrimaryType": false,
+      "hasBlueprint": false,
+      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/5ba3eca386bd7b936253e55f1cfca998f64b24613e6ccac4195b073b9833fd10.webp",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/5ba3eca386bd7b936253e55f1cfca998f64b24613e6ccac4195b073b9833fd10.webp",
+      "blueprint": null,
+      "variants": [
+        {
+          "id": "storm-hut-override-code",
+          "name": "Storm Hut Override Code",
+          "rarity": "Rare",
+          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/5ba3eca386bd7b936253e55f1cfca998f64b24613e6ccac4195b073b9833fd10.webp"
+        }
+      ],
+      "spawn": {
+        "provider": "MetaForge",
+        "lootArea": null,
+        "lootAreas": [],
+        "sources": [],
+        "locations": [],
+        "droppedBy": []
+      },
+      "source": {
+        "provider": "MetaForge",
+        "itemId": "storm-hut-override-code",
+        "itemType": "Key"
+      },
+      "image": "assets/items/storm-hut-override-code.webp"
+    },
+    {
       "id": "straw",
       "name": "Straw (Scrappy Outfit)",
       "description": null,
@@ -43122,6 +43717,41 @@
         "itemType": "Cosmetic"
       },
       "image": "assets/items/straw.png"
+    },
+    {
+      "id": "straw-ram-backpack-attachment",
+      "name": "Straw Ram (Backpack Attachment)",
+      "description": null,
+      "rarity": "Unknown",
+      "type": "Cosmetic",
+      "rawType": "Cosmetic",
+      "isPrimaryType": false,
+      "hasBlueprint": false,
+      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/9e7ce7560d6081fcc77b932d7da73ae1032c3ecacf55223317553704cad6344b.webp",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/9e7ce7560d6081fcc77b932d7da73ae1032c3ecacf55223317553704cad6344b.webp",
+      "blueprint": null,
+      "variants": [
+        {
+          "id": "straw-ram-backpack-attachment",
+          "name": "Straw Ram (Backpack Attachment)",
+          "rarity": "Unknown",
+          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/9e7ce7560d6081fcc77b932d7da73ae1032c3ecacf55223317553704cad6344b.webp"
+        }
+      ],
+      "spawn": {
+        "provider": "MetaForge",
+        "lootArea": null,
+        "lootAreas": [],
+        "sources": [],
+        "locations": [],
+        "droppedBy": []
+      },
+      "source": {
+        "provider": "MetaForge",
+        "itemId": "straw-ram-backpack-attachment",
+        "itemType": "Cosmetic"
+      },
+      "image": "assets/items/straw-ram-backpack-attachment.webp"
     },
     {
       "id": "striker-outfit",
@@ -43229,41 +43859,6 @@
       "image": "assets/items/game-cosmetic-n1378660176.png"
     },
     {
-      "id": "study-armchair-res-armchair-01-a",
-      "name": "Study Armchair",
-      "description": null,
-      "rarity": "Legendary",
-      "type": "Furniture",
-      "rawType": "Furniture",
-      "isPrimaryType": false,
-      "hasBlueprint": false,
-      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261030/eab3e05466f62a712a19814d463f2dd5b11c637eecd5f98ddc64cb39b0421426.png",
-      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261030/eab3e05466f62a712a19814d463f2dd5b11c637eecd5f98ddc64cb39b0421426.png",
-      "blueprint": null,
-      "variants": [
-        {
-          "id": "study-armchair-res-armchair-01-a",
-          "name": "Study Armchair",
-          "rarity": "Legendary",
-          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261030/eab3e05466f62a712a19814d463f2dd5b11c637eecd5f98ddc64cb39b0421426.png"
-        }
-      ],
-      "spawn": {
-        "provider": "MetaForge",
-        "lootArea": null,
-        "lootAreas": [],
-        "sources": [],
-        "locations": [],
-        "droppedBy": []
-      },
-      "source": {
-        "provider": "MetaForge",
-        "itemId": "study-armchair-res-armchair-01-a",
-        "itemType": "Furniture"
-      },
-      "image": "assets/items/study-armchair-res-armchair-01-a.png"
-    },
-    {
       "id": "study-armchair",
       "name": "Study Armchair",
       "description": null,
@@ -43297,6 +43892,41 @@
         "itemType": "Furniture"
       },
       "image": "assets/items/study-armchair.png"
+    },
+    {
+      "id": "study-armchair-res-armchair-01-a",
+      "name": "Study Armchair",
+      "description": null,
+      "rarity": "Legendary",
+      "type": "Furniture",
+      "rawType": "Furniture",
+      "isPrimaryType": false,
+      "hasBlueprint": false,
+      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261030/eab3e05466f62a712a19814d463f2dd5b11c637eecd5f98ddc64cb39b0421426.png",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261030/eab3e05466f62a712a19814d463f2dd5b11c637eecd5f98ddc64cb39b0421426.png",
+      "blueprint": null,
+      "variants": [
+        {
+          "id": "study-armchair-res-armchair-01-a",
+          "name": "Study Armchair",
+          "rarity": "Legendary",
+          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261030/eab3e05466f62a712a19814d463f2dd5b11c637eecd5f98ddc64cb39b0421426.png"
+        }
+      ],
+      "spawn": {
+        "provider": "MetaForge",
+        "lootArea": null,
+        "lootAreas": [],
+        "sources": [],
+        "locations": [],
+        "droppedBy": []
+      },
+      "source": {
+        "provider": "MetaForge",
+        "itemId": "study-armchair-res-armchair-01-a",
+        "itemType": "Furniture"
+      },
+      "image": "assets/items/study-armchair-res-armchair-01-a.png"
     },
     {
       "id": "study-armchair-design-res-armchair-01-a",
@@ -46035,6 +46665,41 @@
         "itemType": "Cosmetic"
       },
       "image": "assets/items/game-cosmetic-2094056094.png"
+    },
+    {
+      "id": "tiger-iron-stencil",
+      "name": "Tiger Iron Stencil",
+      "description": null,
+      "rarity": "Epic",
+      "type": "Stencil",
+      "rawType": "Stencil",
+      "isPrimaryType": false,
+      "hasBlueprint": false,
+      "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/ab8c43673e13bb06a57f0bb342421b03cb0554a0f0bf375687796e08d6cfe87e.webp",
+      "itemImageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/ab8c43673e13bb06a57f0bb342421b03cb0554a0f0bf375687796e08d6cfe87e.webp",
+      "blueprint": null,
+      "variants": [
+        {
+          "id": "tiger-iron-stencil",
+          "name": "Tiger Iron Stencil",
+          "rarity": "Epic",
+          "imageRemote": "https://static.metaforge.app/arc-raiders/preview/20261208/ab8c43673e13bb06a57f0bb342421b03cb0554a0f0bf375687796e08d6cfe87e.webp"
+        }
+      ],
+      "spawn": {
+        "provider": "MetaForge",
+        "lootArea": null,
+        "lootAreas": [],
+        "sources": [],
+        "locations": [],
+        "droppedBy": []
+      },
+      "source": {
+        "provider": "MetaForge",
+        "itemId": "tiger-iron-stencil",
+        "itemType": "Stencil"
+      },
+      "image": "assets/items/tiger-iron-stencil.webp"
     },
     {
       "id": "toaster",
