@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T18:48:56.879672+00:00",
+  "generatedAt": "2026-12-10T03:21:08.417013+00:00",
   "source": {
     "provider": "MetaForge",
     "endpoint": "https://metaforge.app/api/arc-raiders/weekly-trials"
@@ -12,7 +12,7 @@
       "name": "Damage Fireballs, Fireflies or Vaporizers",
       "image": "https://static.metaforge.app/arc-raiders/weekly-trials/damage-fireballs-fireflies-or-vaporizers.webp",
       "localImage": "assets/weekly-trials/9P6pNxCl.webp",
-      "guideLink": "",
+      "guideLink": "https://metaforge.app/arc-raiders/damage-fireballs-fireflies-or-vaporizers",
       "multiplier": 1.5,
       "type": "Damage",
       "mapNames": [],
@@ -27,7 +27,7 @@
       "name": "Deal damage to ARC while riding a Wasp",
       "image": "https://static.metaforge.app/arc-raiders/weekly-trials/deal-damage-to-arc-while-riding-a-wasp.webp",
       "localImage": "assets/weekly-trials/SL1sm2xy.webp",
-      "guideLink": "",
+      "guideLink": "https://metaforge.app/arc-raiders/deal-damage-to-arc-while-riding-a-wasp",
       "multiplier": 3,
       "type": "DamageWhileStandingOnArc",
       "mapNames": [],
@@ -42,7 +42,7 @@
       "name": "Open containers in Riven Tides",
       "image": "https://static.metaforge.app/arc-raiders/weekly-trials/open-containers-in-riven-tides-on-riven-tides.webp",
       "localImage": "assets/weekly-trials/NfghKy05.webp",
-      "guideLink": "",
+      "guideLink": "https://metaforge.app/arc-raiders/open-containers-in-riven-tides",
       "multiplier": 50,
       "type": "Interact",
       "mapNames": [
@@ -64,7 +64,7 @@
       "name": "Search Snowpiles",
       "image": "https://static.metaforge.app/arc-raiders/weekly-trials/search-snowpiles.webp",
       "localImage": "assets/weekly-trials/ck8JRoDe.webp",
-      "guideLink": "",
+      "guideLink": "https://metaforge.app/arc-raiders/search-snowpiles",
       "multiplier": 500,
       "type": "Interact",
       "mapNames": [],
@@ -79,7 +79,7 @@
       "name": "Throw snowballs at ARC",
       "image": "https://static.metaforge.app/arc-raiders/weekly-trials/throw-snowballs-at-arc.webp",
       "localImage": "assets/weekly-trials/TJR6raWT.webp",
-      "guideLink": "",
+      "guideLink": "https://metaforge.app/arc-raiders/throw-snowballs-at-arc",
       "multiplier": 100,
       "type": "DamageInstance",
       "mapNames": [],
