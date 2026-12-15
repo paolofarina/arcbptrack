@@ -1,95 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T03:21:08.417013+00:00",
+  "generatedAt": "2026-12-15T14:11:18.118737+00:00",
   "source": {
     "provider": "MetaForge",
     "endpoint": "https://metaforge.app/api/arc-raiders/weekly-trials"
   },
   "current": [
-    {
-      "id": "weekly-trial:9P6pNxCl:658730862:240402232",
-      "trialId": "9P6pNxCl",
-      "name": "Damage Fireballs, Fireflies or Vaporizers",
-      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/damage-fireballs-fireflies-or-vaporizers.webp",
-      "localImage": "assets/weekly-trials/9P6pNxCl.webp",
-      "guideLink": "https://metaforge.app/arc-raiders/damage-fireballs-fireflies-or-vaporizers",
-      "multiplier": 1.5,
-      "type": "Damage",
-      "mapNames": [],
-      "mapCondition": null,
-      "maps": [],
-      "windowStart": 1796731200,
-      "windowEnd": 1797328800
-    },
-    {
-      "id": "weekly-trial:SL1sm2xy:773275817:240402232",
-      "trialId": "SL1sm2xy",
-      "name": "Deal damage to ARC while riding a Wasp",
-      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/deal-damage-to-arc-while-riding-a-wasp.webp",
-      "localImage": "assets/weekly-trials/SL1sm2xy.webp",
-      "guideLink": "https://metaforge.app/arc-raiders/deal-damage-to-arc-while-riding-a-wasp",
-      "multiplier": 3,
-      "type": "DamageWhileStandingOnArc",
-      "mapNames": [],
-      "mapCondition": null,
-      "maps": [],
-      "windowStart": 1796731200,
-      "windowEnd": 1797328800
-    },
-    {
-      "id": "weekly-trial:NfghKy05:129818417:240402232",
-      "trialId": "NfghKy05",
-      "name": "Open containers in Riven Tides",
-      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/open-containers-in-riven-tides-on-riven-tides.webp",
-      "localImage": "assets/weekly-trials/NfghKy05.webp",
-      "guideLink": "https://metaforge.app/arc-raiders/open-containers-in-riven-tides",
-      "multiplier": 50,
-      "type": "Interact",
-      "mapNames": [
-        "Riven Tides"
-      ],
-      "mapCondition": null,
-      "maps": [
-        {
-          "id": "riven-tides",
-          "name": "Riven Tides"
-        }
-      ],
-      "windowStart": 1796731200,
-      "windowEnd": 1797328800
-    },
-    {
-      "id": "weekly-trial:ck8JRoDe:313282677:240402232",
-      "trialId": "ck8JRoDe",
-      "name": "Search Snowpiles",
-      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/search-snowpiles.webp",
-      "localImage": "assets/weekly-trials/ck8JRoDe.webp",
-      "guideLink": "https://metaforge.app/arc-raiders/search-snowpiles",
-      "multiplier": 500,
-      "type": "Interact",
-      "mapNames": [],
-      "mapCondition": null,
-      "maps": [],
-      "windowStart": 1796731200,
-      "windowEnd": 1797328800
-    },
-    {
-      "id": "weekly-trial:TJR6raWT:952021903:240402232",
-      "trialId": "TJR6raWT",
-      "name": "Throw snowballs at ARC",
-      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/throw-snowballs-at-arc.webp",
-      "localImage": "assets/weekly-trials/TJR6raWT.webp",
-      "guideLink": "https://metaforge.app/arc-raiders/throw-snowballs-at-arc",
-      "multiplier": 100,
-      "type": "DamageInstance",
-      "mapNames": [],
-      "mapCondition": null,
-      "maps": [],
-      "windowStart": 1796731200,
-      "windowEnd": 1797328800
-    }
-  ],
-  "upcoming": [
     {
       "id": "weekly-trial:dhYdMJ84:337324523:388774158",
       "trialId": "dhYdMJ84",
@@ -171,6 +87,90 @@
       "maps": [],
       "windowStart": 1797336000,
       "windowEnd": 1797933600
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "weekly-trial:S94Jmt9I:161810700:939258325",
+      "trialId": "S94Jmt9I",
+      "name": "Damage ARC using Anvil",
+      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/damage-arc-using-anvil.webp",
+      "localImage": "assets/weekly-trials/S94Jmt9I.webp",
+      "guideLink": "",
+      "multiplier": 3,
+      "type": "Damage",
+      "mapNames": [],
+      "mapCondition": null,
+      "maps": [],
+      "windowStart": 1797940800,
+      "windowEnd": 1798538400
+    },
+    {
+      "id": "weekly-trial:wDPbSJsW:661275240:939258325",
+      "trialId": "wDPbSJsW",
+      "name": "Damage ARC while riding a flying ARC",
+      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/damage-arc-while-riding-a-flying-arc.webp",
+      "localImage": "assets/weekly-trials/wDPbSJsW.webp",
+      "guideLink": "",
+      "multiplier": 2,
+      "type": "DamageWhileStandingOnArc",
+      "mapNames": [],
+      "mapCondition": null,
+      "maps": [],
+      "windowStart": 1797940800,
+      "windowEnd": 1798538400
+    },
+    {
+      "id": "weekly-trial:6WoJFbh2:350916637:939258325",
+      "trialId": "6WoJFbh2",
+      "name": "Loot ARC enemies",
+      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/loot_arc.webp",
+      "localImage": "assets/weekly-trials/6WoJFbh2.webp",
+      "guideLink": "https://metaforge.app/arc-raiders/loot-arc-enemies",
+      "multiplier": 120,
+      "type": "Interact",
+      "mapNames": [],
+      "mapCondition": null,
+      "maps": [],
+      "windowStart": 1797940800,
+      "windowEnd": 1798538400
+    },
+    {
+      "id": "weekly-trial:5G6NEd6J:862412459:939258325",
+      "trialId": "5G6NEd6J",
+      "name": "Open containers in the Hospital",
+      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/open-containers-in-the-hospital.webp",
+      "localImage": "assets/weekly-trials/5G6NEd6J.webp",
+      "guideLink": "https://metaforge.app/arc-raiders/open-containers-in-the-hospital",
+      "multiplier": 200,
+      "type": "Interact",
+      "mapNames": [
+        "Buried City"
+      ],
+      "mapCondition": null,
+      "maps": [
+        {
+          "id": "buried-city",
+          "name": "Buried City"
+        }
+      ],
+      "windowStart": 1797940800,
+      "windowEnd": 1798538400
+    },
+    {
+      "id": "weekly-trial:k1o9Nl2c:779926040:939258325",
+      "trialId": "k1o9Nl2c",
+      "name": "Throw Snowballs at Flying ARC",
+      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/throw-snowballs-at-flying-arc.webp",
+      "localImage": "assets/weekly-trials/k1o9Nl2c.webp",
+      "guideLink": "",
+      "multiplier": 200,
+      "type": "DamageInstance",
+      "mapNames": [],
+      "mapCondition": null,
+      "maps": [],
+      "windowStart": 1797940800,
+      "windowEnd": 1798538400
     }
   ]
 }
