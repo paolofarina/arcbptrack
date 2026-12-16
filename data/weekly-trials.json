@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T14:11:18.118737+00:00",
+  "generatedAt": "2026-12-16T05:31:03.174474+00:00",
   "source": {
     "provider": "MetaForge",
     "endpoint": "https://metaforge.app/api/arc-raiders/weekly-trials"
@@ -12,7 +12,7 @@
       "name": "Damage ARC using Hairpin",
       "image": "https://static.metaforge.app/arc-raiders/weekly-trials/damage-arc-using-hairpin.webp",
       "localImage": "assets/weekly-trials/dhYdMJ84.webp",
-      "guideLink": "",
+      "guideLink": "https://metaforge.app/arc-raiders/damage-arc-using-hairpin",
       "multiplier": 5,
       "type": "Damage",
       "mapNames": [],
@@ -27,7 +27,7 @@
       "name": "Deal Damage to ARC while riding a Bastion",
       "image": "https://static.metaforge.app/arc-raiders/weekly-trials/deal-damage-to-arc-while-riding-a-bastion.webp",
       "localImage": "assets/weekly-trials/wo2eJABN.webp",
-      "guideLink": "",
+      "guideLink": "https://metaforge.app/arc-raiders/deal-damage-to-arc-while-riding-a-bastion",
       "multiplier": 3,
       "type": "DamageWhileStandingOnArc",
       "mapNames": [],
@@ -64,7 +64,7 @@
       "name": "Search Candleberry Bushes",
       "image": "https://static.metaforge.app/arc-raiders/weekly-trials/search-candleberry-bushes.webp",
       "localImage": "assets/weekly-trials/Kuj7NPjS.webp",
-      "guideLink": "",
+      "guideLink": "https://metaforge.app/arc-raiders/search-candleberry-bushes",
       "multiplier": 500,
       "type": "Interact",
       "mapNames": [],
@@ -79,7 +79,7 @@
       "name": "Throw Snowballs at Bullies",
       "image": "https://static.metaforge.app/arc-raiders/weekly-trials/throw-snowballs-at-bullies.webp",
       "localImage": "assets/weekly-trials/TqYUVLnL.webp",
-      "guideLink": "",
+      "guideLink": "https://metaforge.app/arc-raiders/throw-snowballs-at-bullies",
       "multiplier": 200,
       "type": "DamageInstance",
       "mapNames": [],
