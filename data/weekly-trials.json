@@ -1,95 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T05:31:03.174474+00:00",
+  "generatedAt": "2026-12-22T14:23:04.886941+00:00",
   "source": {
     "provider": "MetaForge",
     "endpoint": "https://metaforge.app/api/arc-raiders/weekly-trials"
   },
   "current": [
-    {
-      "id": "weekly-trial:dhYdMJ84:337324523:388774158",
-      "trialId": "dhYdMJ84",
-      "name": "Damage ARC using Hairpin",
-      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/damage-arc-using-hairpin.webp",
-      "localImage": "assets/weekly-trials/dhYdMJ84.webp",
-      "guideLink": "https://metaforge.app/arc-raiders/damage-arc-using-hairpin",
-      "multiplier": 5,
-      "type": "Damage",
-      "mapNames": [],
-      "mapCondition": null,
-      "maps": [],
-      "windowStart": 1797336000,
-      "windowEnd": 1797933600
-    },
-    {
-      "id": "weekly-trial:wo2eJABN:737090586:388774158",
-      "trialId": "wo2eJABN",
-      "name": "Deal Damage to ARC while riding a Bastion",
-      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/deal-damage-to-arc-while-riding-a-bastion.webp",
-      "localImage": "assets/weekly-trials/wo2eJABN.webp",
-      "guideLink": "https://metaforge.app/arc-raiders/deal-damage-to-arc-while-riding-a-bastion",
-      "multiplier": 3,
-      "type": "DamageWhileStandingOnArc",
-      "mapNames": [],
-      "mapCondition": null,
-      "maps": [],
-      "windowStart": 1797336000,
-      "windowEnd": 1797933600
-    },
-    {
-      "id": "weekly-trial:fkkcYRKp:717538521:388774158",
-      "trialId": "fkkcYRKp",
-      "name": "Open Containers within the Spaceport walls",
-      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/open-containers-within-the-spaceport-walls.webp",
-      "localImage": "assets/weekly-trials/fkkcYRKp.webp",
-      "guideLink": "https://metaforge.app/arc-raiders/open-containers-within-the-spaceport-walls",
-      "multiplier": 75,
-      "type": "Interact",
-      "mapNames": [
-        "Spaceport"
-      ],
-      "mapCondition": null,
-      "maps": [
-        {
-          "id": "spaceport",
-          "name": "Spaceport"
-        }
-      ],
-      "windowStart": 1797336000,
-      "windowEnd": 1797933600
-    },
-    {
-      "id": "weekly-trial:Kuj7NPjS:222459653:388774158",
-      "trialId": "Kuj7NPjS",
-      "name": "Search Candleberry Bushes",
-      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/search-candleberry-bushes.webp",
-      "localImage": "assets/weekly-trials/Kuj7NPjS.webp",
-      "guideLink": "https://metaforge.app/arc-raiders/search-candleberry-bushes",
-      "multiplier": 500,
-      "type": "Interact",
-      "mapNames": [],
-      "mapCondition": null,
-      "maps": [],
-      "windowStart": 1797336000,
-      "windowEnd": 1797933600
-    },
-    {
-      "id": "weekly-trial:TqYUVLnL:927250565:388774158",
-      "trialId": "TqYUVLnL",
-      "name": "Throw Snowballs at Bullies",
-      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/throw-snowballs-at-bullies.webp",
-      "localImage": "assets/weekly-trials/TqYUVLnL.webp",
-      "guideLink": "https://metaforge.app/arc-raiders/throw-snowballs-at-bullies",
-      "multiplier": 200,
-      "type": "DamageInstance",
-      "mapNames": [],
-      "mapCondition": null,
-      "maps": [],
-      "windowStart": 1797336000,
-      "windowEnd": 1797933600
-    }
-  ],
-  "upcoming": [
     {
       "id": "weekly-trial:S94Jmt9I:161810700:939258325",
       "trialId": "S94Jmt9I",
@@ -171,6 +87,90 @@
       "maps": [],
       "windowStart": 1797940800,
       "windowEnd": 1798538400
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "weekly-trial:lbBhYkuo:316800189:220428511",
+      "trialId": "lbBhYkuo",
+      "name": "Damage ARC using Wolfpack",
+      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/damage-arc-using-wolfpack.webp",
+      "localImage": "assets/weekly-trials/lbBhYkuo.webp",
+      "guideLink": "",
+      "multiplier": 0.5,
+      "type": "Damage",
+      "mapNames": [],
+      "mapCondition": null,
+      "maps": [],
+      "windowStart": 1798545600,
+      "windowEnd": 1799143200
+    },
+    {
+      "id": "weekly-trial:dnNHEfij:585229784:220428511",
+      "trialId": "dnNHEfij",
+      "name": "Deal Damage to ARC while riding a Rocketeer",
+      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/deal-damage-to-arc-while-riding-a-rocketeer.webp",
+      "localImage": "assets/weekly-trials/dnNHEfij.webp",
+      "guideLink": "",
+      "multiplier": 3,
+      "type": "DamageWhileStandingOnArc",
+      "mapNames": [],
+      "mapCondition": null,
+      "maps": [],
+      "windowStart": 1798545600,
+      "windowEnd": 1799143200
+    },
+    {
+      "id": "weekly-trial:VLvd57Th:994060687:220428511",
+      "trialId": "VLvd57Th",
+      "name": "Open containers in the Swamp",
+      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/open-containers-in-the-swamp.webp",
+      "localImage": "assets/weekly-trials/VLvd57Th.webp",
+      "guideLink": "https://metaforge.app/arc-raiders/open-containers-in-the-swamp",
+      "multiplier": 200,
+      "type": "Interact",
+      "mapNames": [
+        "The Dam"
+      ],
+      "mapCondition": null,
+      "maps": [
+        {
+          "id": "the-dam",
+          "name": "The Dam"
+        }
+      ],
+      "windowStart": 1798545600,
+      "windowEnd": 1799143200
+    },
+    {
+      "id": "weekly-trial:ck8JRoDe:411648073:220428511",
+      "trialId": "ck8JRoDe",
+      "name": "Search Snowpiles",
+      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/search-snowpiles.webp",
+      "localImage": "assets/weekly-trials/ck8JRoDe.webp",
+      "guideLink": "https://metaforge.app/arc-raiders/search-snowpiles",
+      "multiplier": 500,
+      "type": "Interact",
+      "mapNames": [],
+      "mapCondition": null,
+      "maps": [],
+      "windowStart": 1798545600,
+      "windowEnd": 1799143200
+    },
+    {
+      "id": "weekly-trial:nmOuFtaJ:170341824:220428511",
+      "trialId": "nmOuFtaJ",
+      "name": "Throw snowballs at Leapers",
+      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/throw-snowballs-at-leapers.webp",
+      "localImage": "assets/weekly-trials/nmOuFtaJ.webp",
+      "guideLink": "",
+      "multiplier": 200,
+      "type": "DamageInstance",
+      "mapNames": [],
+      "mapCondition": null,
+      "maps": [],
+      "windowStart": 1798545600,
+      "windowEnd": 1799143200
     }
   ]
 }
