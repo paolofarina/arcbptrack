@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T10:32:55.168Z",
+  "generatedAt": "2026-12-27T11:34:26.341Z",
   "source": {
     "provider": "MetaForge",
     "endpoint": "https://metaforge.app/api/arc-raiders/item-location-votes"
   },
   "totalItems": 1381,
   "queriedItems": 1381,
-  "itemsWithVotes": 563,
+  "itemsWithVotes": 564,
   "items": {
     "leviathans-crown-ship-model": {
       "itemId": "leviathans-crown-ship-model",
@@ -2516,24 +2516,24 @@
     "amplification-module-mk-v": {
       "itemId": "amplification-module-mk-v",
       "available": true,
-      "totalVotes": 6,
+      "totalVotes": 8,
       "totals": {
-        "container": 1,
-        "map": 3,
+        "container": 2,
+        "map": 4,
         "event": 2
       },
       "top": {
         "container": {
           "key": "med_crate",
           "name": "Med Crate",
-          "votes": 1,
+          "votes": 2,
           "percent": 100
         },
         "map": {
-          "key": "blue-gate",
-          "name": "Blue Gate",
-          "votes": 1,
-          "percent": 33.3
+          "key": "pendola-pass",
+          "name": "Pendola Pass",
+          "votes": 2,
+          "percent": 50
         },
         "event": {
           "key": "arc_frigate",
@@ -2547,28 +2547,28 @@
           {
             "key": "med_crate",
             "name": "Med Crate",
-            "votes": 1,
+            "votes": 2,
             "percent": 100
           }
         ],
         "map": [
           {
+            "key": "pendola-pass",
+            "name": "Pendola Pass",
+            "votes": 2,
+            "percent": 50
+          },
+          {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 1,
-            "percent": 33.3
+            "percent": 25
           },
           {
             "key": "dam",
             "name": "Dam Battlegrounds",
             "votes": 1,
-            "percent": 33.3
-          },
-          {
-            "key": "pendola-pass",
-            "name": "Pendola Pass",
-            "votes": 1,
-            "percent": 33.3
+            "percent": 25
           }
         ],
         "event": [
@@ -4788,30 +4788,30 @@
     "angled-grip-iii": {
       "itemId": "angled-grip-iii-recipe",
       "available": true,
-      "totalVotes": 167,
+      "totalVotes": 170,
       "totals": {
-        "container": 55,
-        "map": 60,
-        "event": 52
+        "container": 56,
+        "map": 61,
+        "event": 53
       },
       "top": {
         "container": {
           "key": "base_container",
           "name": "Container",
-          "votes": 34,
-          "percent": 61.8
+          "votes": 35,
+          "percent": 62.5
         },
         "map": {
           "key": "dam",
           "name": "Dam Battlegrounds",
           "votes": 22,
-          "percent": 36.7
+          "percent": 36.1
         },
         "event": {
           "key": "cold_snap",
           "name": "Cold Snap",
-          "votes": 20,
-          "percent": 38.5
+          "votes": 21,
+          "percent": 39.6
         }
       },
       "groups": {
@@ -4819,20 +4819,20 @@
           {
             "key": "base_container",
             "name": "Container",
-            "votes": 34,
-            "percent": 61.8
+            "votes": 35,
+            "percent": 62.5
           },
           {
             "key": "locker",
             "name": "Lockers",
             "votes": 11,
-            "percent": 20
+            "percent": 19.6
           },
           {
             "key": "breachable_container",
             "name": "Breachable Container",
             "votes": 9,
-            "percent": 16.4
+            "percent": 16.1
           },
           {
             "key": "car",
@@ -4846,25 +4846,31 @@
             "key": "dam",
             "name": "Dam Battlegrounds",
             "votes": 22,
-            "percent": 36.7
+            "percent": 36.1
           },
           {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 17,
-            "percent": 28.3
+            "percent": 27.9
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
             "votes": 11,
-            "percent": 18.3
+            "percent": 18
           },
           {
             "key": "buried-city",
             "name": "Buried City",
             "votes": 6,
-            "percent": 10
+            "percent": 9.8
+          },
+          {
+            "key": "riven-tides",
+            "name": "Riven Tides",
+            "votes": 2,
+            "percent": 3.3
           },
           {
             "key": "stella-montis",
@@ -4876,45 +4882,39 @@
             "key": "pendola-pass",
             "name": "Pendola Pass",
             "votes": 1,
-            "percent": 1.7
-          },
-          {
-            "key": "riven-tides",
-            "name": "Riven Tides",
-            "votes": 1,
-            "percent": 1.7
+            "percent": 1.6
           }
         ],
         "event": [
           {
             "key": "cold_snap",
             "name": "Cold Snap",
-            "votes": 20,
-            "percent": 38.5
+            "votes": 21,
+            "percent": 39.6
           },
           {
             "key": "electromagnetic_storm",
             "name": "Electromagnetic Storm",
             "votes": 11,
-            "percent": 21.2
+            "percent": 20.8
           },
           {
             "key": "night_raid",
             "name": "Night Raid",
             "votes": 10,
-            "percent": 19.2
+            "percent": 18.9
           },
           {
             "key": "hurricane",
             "name": "Hurricane",
             "votes": 7,
-            "percent": 13.5
+            "percent": 13.2
           },
           {
             "key": "locked_gate",
             "name": "Locked Gate",
             "votes": 3,
-            "percent": 5.8
+            "percent": 5.7
           },
           {
             "key": "day_raid",
@@ -7138,10 +7138,10 @@
     "arc-insulated-coupler": {
       "itemId": "arc-insulated-coupler",
       "available": true,
-      "totalVotes": 6,
+      "totalVotes": 7,
       "totals": {
         "container": 0,
-        "map": 2,
+        "map": 3,
         "event": 4
       },
       "top": {
@@ -7150,7 +7150,7 @@
           "key": "buried-city",
           "name": "Buried City",
           "votes": 2,
-          "percent": 100
+          "percent": 66.7
         },
         "event": {
           "key": "redirection",
@@ -7166,7 +7166,13 @@
             "key": "buried-city",
             "name": "Buried City",
             "votes": 2,
-            "percent": 100
+            "percent": 66.7
+          },
+          {
+            "key": "blue-gate",
+            "name": "Blue Gate",
+            "votes": 1,
+            "percent": 33.3
           }
         ],
         "event": [
@@ -7402,18 +7408,18 @@
     "arc-plated-coupler": {
       "itemId": "arc-plated-coupler",
       "available": true,
-      "totalVotes": 23,
+      "totalVotes": 24,
       "totals": {
-        "container": 4,
+        "container": 5,
         "map": 13,
         "event": 6
       },
       "top": {
         "container": {
-          "key": "arc_courier",
-          "name": "Arc Courier",
-          "votes": 1,
-          "percent": 25
+          "key": "arc_probe",
+          "name": "Arc Probe",
+          "votes": 2,
+          "percent": 40
         },
         "map": {
           "key": "pendola-pass",
@@ -7431,28 +7437,28 @@
       "groups": {
         "container": [
           {
+            "key": "arc_probe",
+            "name": "Arc Probe",
+            "votes": 2,
+            "percent": 40
+          },
+          {
             "key": "arc_courier",
             "name": "Arc Courier",
             "votes": 1,
-            "percent": 25
+            "percent": 20
           },
           {
             "key": "arc_husk",
             "name": "Arc Husk",
             "votes": 1,
-            "percent": 25
-          },
-          {
-            "key": "arc_probe",
-            "name": "Arc Probe",
-            "votes": 1,
-            "percent": 25
+            "percent": 20
           },
           {
             "key": "baron_husk",
             "name": "Baron Husk",
             "votes": 1,
-            "percent": 25
+            "percent": 20
           }
         ],
         "map": [
@@ -11790,24 +11796,24 @@
     "blue-gate-communication-tower-key": {
       "itemId": "blue-gate-communication-tower-key",
       "available": true,
-      "totalVotes": 18,
+      "totalVotes": 20,
       "totals": {
-        "container": 8,
-        "map": 7,
+        "container": 9,
+        "map": 8,
         "event": 3
       },
       "top": {
         "container": {
           "key": "base_container",
           "name": "Container",
-          "votes": 5,
-          "percent": 62.5
+          "votes": 6,
+          "percent": 66.7
         },
         "map": {
           "key": "buried-city",
           "name": "Buried City",
-          "votes": 4,
-          "percent": 57.1
+          "votes": 5,
+          "percent": 62.5
         },
         "event": {
           "key": "night_raid",
@@ -11821,28 +11827,28 @@
           {
             "key": "base_container",
             "name": "Container",
-            "votes": 5,
-            "percent": 62.5
+            "votes": 6,
+            "percent": 66.7
           },
           {
             "key": "breachable_container",
             "name": "Breachable Container",
             "votes": 3,
-            "percent": 37.5
+            "percent": 33.3
           }
         ],
         "map": [
           {
             "key": "buried-city",
             "name": "Buried City",
-            "votes": 4,
-            "percent": 57.1
+            "votes": 5,
+            "percent": 62.5
           },
           {
             "key": "dam",
             "name": "Dam Battlegrounds",
             "votes": 3,
-            "percent": 42.9
+            "percent": 37.5
           }
         ],
         "event": [
@@ -18486,10 +18492,10 @@
     "comet-igniter": {
       "itemId": "comet-igniter",
       "available": true,
-      "totalVotes": 26,
+      "totalVotes": 27,
       "totals": {
         "container": 0,
-        "map": 26,
+        "map": 27,
         "event": 0
       },
       "top": {
@@ -18497,8 +18503,8 @@
         "map": {
           "key": "buried-city",
           "name": "Buried City",
-          "votes": 10,
-          "percent": 38.5
+          "votes": 11,
+          "percent": 40.7
         },
         "event": null
       },
@@ -18508,38 +18514,38 @@
           {
             "key": "buried-city",
             "name": "Buried City",
-            "votes": 10,
-            "percent": 38.5
+            "votes": 11,
+            "percent": 40.7
           },
           {
             "key": "dam",
             "name": "Dam Battlegrounds",
             "votes": 6,
-            "percent": 23.1
+            "percent": 22.2
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
             "votes": 4,
-            "percent": 15.4
+            "percent": 14.8
           },
           {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 3,
-            "percent": 11.5
+            "percent": 11.1
           },
           {
             "key": "stella-montis",
             "name": "Stella Montis",
             "votes": 2,
-            "percent": 7.7
+            "percent": 7.4
           },
           {
             "key": "riven-tides",
             "name": "Riven Tides",
             "votes": 1,
-            "percent": 3.8
+            "percent": 3.7
           }
         ],
         "event": []
@@ -18794,30 +18800,30 @@
     "compensator-iii": {
       "itemId": "compensator-iii-recipe",
       "available": true,
-      "totalVotes": 213,
+      "totalVotes": 223,
       "totals": {
-        "container": 71,
-        "map": 74,
-        "event": 68
+        "container": 75,
+        "map": 77,
+        "event": 71
       },
       "top": {
         "container": {
           "key": "base_container",
           "name": "Container",
-          "votes": 53,
-          "percent": 74.6
+          "votes": 56,
+          "percent": 74.7
         },
         "map": {
           "key": "blue-gate",
           "name": "Blue Gate",
           "votes": 32,
-          "percent": 43.2
+          "percent": 41.6
         },
         "event": {
           "key": "electromagnetic_storm",
           "name": "Electromagnetic Storm",
-          "votes": 16,
-          "percent": 23.5
+          "votes": 17,
+          "percent": 23.9
         }
       },
       "groups": {
@@ -18825,38 +18831,38 @@
           {
             "key": "base_container",
             "name": "Container",
-            "votes": 53,
-            "percent": 74.6
+            "votes": 56,
+            "percent": 74.7
           },
           {
             "key": "locker",
             "name": "Lockers",
-            "votes": 13,
-            "percent": 18.3
+            "votes": 14,
+            "percent": 18.7
           },
           {
             "key": "breachable_container",
             "name": "Breachable Container",
             "votes": 2,
-            "percent": 2.8
+            "percent": 2.7
           },
           {
             "key": "arc_husk",
             "name": "Arc Husk",
             "votes": 1,
-            "percent": 1.4
+            "percent": 1.3
           },
           {
             "key": "baron_husk",
             "name": "Baron Husk",
             "votes": 1,
-            "percent": 1.4
+            "percent": 1.3
           },
           {
             "key": "car",
             "name": "Cars",
             "votes": 1,
-            "percent": 1.4
+            "percent": 1.3
           }
         ],
         "map": [
@@ -18864,75 +18870,75 @@
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 32,
-            "percent": 43.2
+            "percent": 41.6
           },
           {
             "key": "dam",
             "name": "Dam Battlegrounds",
-            "votes": 16,
-            "percent": 21.6
+            "votes": 17,
+            "percent": 22.1
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
-            "votes": 14,
-            "percent": 18.9
+            "votes": 15,
+            "percent": 19.5
           },
           {
             "key": "buried-city",
             "name": "Buried City",
-            "votes": 12,
-            "percent": 16.2
+            "votes": 13,
+            "percent": 16.9
           }
         ],
         "event": [
           {
             "key": "electromagnetic_storm",
             "name": "Electromagnetic Storm",
-            "votes": 16,
-            "percent": 23.5
+            "votes": 17,
+            "percent": 23.9
           },
           {
             "key": "hurricane",
             "name": "Hurricane",
             "votes": 15,
-            "percent": 22.1
+            "percent": 21.1
           },
           {
             "key": "cold_snap",
             "name": "Cold Snap",
-            "votes": 12,
-            "percent": 17.6
+            "votes": 14,
+            "percent": 19.7
           },
           {
             "key": "locked_gate",
             "name": "Locked Gate",
             "votes": 9,
-            "percent": 13.2
+            "percent": 12.7
           },
           {
             "key": "night_raid",
             "name": "Night Raid",
             "votes": 9,
-            "percent": 13.2
+            "percent": 12.7
           },
           {
             "key": "hidden_bunker",
             "name": "Hidden Bunker",
             "votes": 5,
-            "percent": 7.4
+            "percent": 7
           },
           {
             "key": "day_raid",
             "name": "Day Raid (Standard)",
             "votes": 1,
-            "percent": 1.5
+            "percent": 1.4
           },
           {
             "key": "uncovered_caches",
             "name": "Uncovered Caches",
             "votes": 1,
-            "percent": 1.5
+            "percent": 1.4
           }
         ]
       }
@@ -22580,30 +22586,48 @@
     "desk-lamp": {
       "itemId": "desk-lamp",
       "available": true,
-      "totalVotes": 1,
+      "totalVotes": 3,
       "totals": {
-        "container": 0,
-        "map": 1,
+        "container": 1,
+        "map": 2,
         "event": 0
       },
       "top": {
-        "container": null,
-        "map": {
-          "key": "pendola-pass",
-          "name": "Pendola Pass",
+        "container": {
+          "key": "locker",
+          "name": "Lockers",
           "votes": 1,
           "percent": 100
+        },
+        "map": {
+          "key": "buried-city",
+          "name": "Buried City",
+          "votes": 1,
+          "percent": 50
         },
         "event": null
       },
       "groups": {
-        "container": [],
+        "container": [
+          {
+            "key": "locker",
+            "name": "Lockers",
+            "votes": 1,
+            "percent": 100
+          }
+        ],
         "map": [
+          {
+            "key": "buried-city",
+            "name": "Buried City",
+            "votes": 1,
+            "percent": 50
+          },
           {
             "key": "pendola-pass",
             "name": "Pendola Pass",
             "votes": 1,
-            "percent": 100
+            "percent": 50
           }
         ],
         "event": []
@@ -23608,30 +23632,30 @@
     "dolabra": {
       "itemId": "dolabra-blueprint",
       "available": true,
-      "totalVotes": 303,
+      "totalVotes": 307,
       "totals": {
-        "container": 97,
-        "map": 103,
-        "event": 103
+        "container": 99,
+        "map": 104,
+        "event": 104
       },
       "top": {
         "container": {
           "key": "breachable_container",
           "name": "Breachable Container",
-          "votes": 46,
-          "percent": 47.4
+          "votes": 47,
+          "percent": 47.5
         },
         "map": {
           "key": "buried-city",
           "name": "Buried City",
           "votes": 36,
-          "percent": 35
+          "percent": 34.6
         },
         "event": {
           "key": "close_scrutiny",
           "name": "Close Scrutiny",
           "votes": 66,
-          "percent": 64.1
+          "percent": 63.5
         }
       },
       "groups": {
@@ -23639,110 +23663,110 @@
           {
             "key": "breachable_container",
             "name": "Breachable Container",
-            "votes": 46,
-            "percent": 47.4
+            "votes": 47,
+            "percent": 47.5
           },
           {
             "key": "base_container",
             "name": "Container",
             "votes": 9,
-            "percent": 9.3
+            "percent": 9.1
           },
           {
             "key": "ammo_crate",
             "name": "Ammo Crate",
             "votes": 6,
-            "percent": 6.2
+            "percent": 6.1
           },
           {
             "key": "arc_courier",
             "name": "Arc Courier",
             "votes": 4,
-            "percent": 4.1
+            "percent": 4
+          },
+          {
+            "key": "locker",
+            "name": "Lockers",
+            "votes": 4,
+            "percent": 4
           },
           {
             "key": "raider_cache",
             "name": "Raider Cache",
             "votes": 4,
-            "percent": 4.1
+            "percent": 4
           },
           {
             "key": "arc_probe",
             "name": "Arc Probe",
             "votes": 3,
-            "percent": 3.1
-          },
-          {
-            "key": "locker",
-            "name": "Lockers",
-            "votes": 3,
-            "percent": 3.1
+            "percent": 3
           },
           {
             "key": "android",
             "name": "Android",
             "votes": 2,
-            "percent": 2.1
+            "percent": 2
           },
           {
             "key": "arc_husk",
             "name": "Arc Husk",
             "votes": 2,
-            "percent": 2.1
+            "percent": 2
           },
           {
             "key": "bag",
             "name": "Bags",
             "votes": 2,
-            "percent": 2.1
+            "percent": 2
           },
           {
             "key": "baron_husk",
             "name": "Baron Husk",
             "votes": 2,
-            "percent": 2.1
+            "percent": 2
           },
           {
             "key": "basket",
             "name": "Baskets",
             "votes": 2,
-            "percent": 2.1
+            "percent": 2
           },
           {
             "key": "box",
             "name": "Boxes",
             "votes": 2,
-            "percent": 2.1
+            "percent": 2
           },
           {
             "key": "car",
             "name": "Cars",
             "votes": 2,
-            "percent": 2.1
+            "percent": 2
           },
           {
             "key": "utility_crate",
             "name": "Grenade Tube",
             "votes": 2,
-            "percent": 2.1
+            "percent": 2
           },
           {
             "key": "med_crate",
             "name": "Med Crate",
             "votes": 2,
-            "percent": 2.1
+            "percent": 2
           },
           {
             "key": "security_breach",
             "name": "Security Breach",
             "votes": 2,
-            "percent": 2.1
+            "percent": 2
           },
           {
             "key": "weapon_case",
             "name": "Weapon Case",
             "votes": 2,
-            "percent": 2.1
+            "percent": 2
           }
         ],
         "map": [
@@ -23750,25 +23774,25 @@
             "key": "buried-city",
             "name": "Buried City",
             "votes": 36,
-            "percent": 35
+            "percent": 34.6
           },
           {
             "key": "dam",
             "name": "Dam Battlegrounds",
-            "votes": 24,
-            "percent": 23.3
+            "votes": 25,
+            "percent": 24
           },
           {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 22,
-            "percent": 21.4
+            "percent": 21.2
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
             "votes": 17,
-            "percent": 16.5
+            "percent": 16.3
           },
           {
             "key": "stella-montis",
@@ -23788,25 +23812,25 @@
             "key": "close_scrutiny",
             "name": "Close Scrutiny",
             "votes": 66,
-            "percent": 64.1
+            "percent": 63.5
           },
           {
             "key": "cold_snap",
             "name": "Cold Snap",
             "votes": 8,
-            "percent": 7.8
+            "percent": 7.7
           },
           {
             "key": "electromagnetic_storm",
             "name": "Electromagnetic Storm",
-            "votes": 4,
-            "percent": 3.9
+            "votes": 5,
+            "percent": 4.8
           },
           {
             "key": "hurricane",
             "name": "Hurricane",
             "votes": 4,
-            "percent": 3.9
+            "percent": 3.8
           },
           {
             "key": "bird_city",
@@ -26860,30 +26884,30 @@
     "extended-barrel": {
       "itemId": "extended-barrel-recipe",
       "available": true,
-      "totalVotes": 130,
+      "totalVotes": 133,
       "totals": {
-        "container": 53,
-        "map": 39,
-        "event": 38
+        "container": 54,
+        "map": 40,
+        "event": 39
       },
       "top": {
         "container": {
           "key": "base_container",
           "name": "Container",
-          "votes": 16,
-          "percent": 30.2
+          "votes": 17,
+          "percent": 31.5
         },
         "map": {
           "key": "dam",
           "name": "Dam Battlegrounds",
-          "votes": 18,
-          "percent": 46.2
+          "votes": 19,
+          "percent": 47.5
         },
         "event": {
           "key": "cold_snap",
           "name": "Cold Snap",
-          "votes": 15,
-          "percent": 39.5
+          "votes": 16,
+          "percent": 41
         }
       },
       "groups": {
@@ -26891,26 +26915,26 @@
           {
             "key": "base_container",
             "name": "Container",
-            "votes": 16,
-            "percent": 30.2
+            "votes": 17,
+            "percent": 31.5
           },
           {
             "key": "breachable_container",
             "name": "Breachable Container",
             "votes": 15,
-            "percent": 28.3
+            "percent": 27.8
           },
           {
             "key": "locker",
             "name": "Lockers",
             "votes": 7,
-            "percent": 13.2
+            "percent": 13
           },
           {
             "key": "security_breach",
             "name": "Security Breach",
             "votes": 2,
-            "percent": 3.8
+            "percent": 3.7
           },
           {
             "key": "ammo_crate",
@@ -26995,70 +27019,70 @@
           {
             "key": "dam",
             "name": "Dam Battlegrounds",
-            "votes": 18,
-            "percent": 46.2
+            "votes": 19,
+            "percent": 47.5
           },
           {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 12,
-            "percent": 30.8
+            "percent": 30
           },
           {
             "key": "buried-city",
             "name": "Buried City",
             "votes": 8,
-            "percent": 20.5
+            "percent": 20
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
             "votes": 1,
-            "percent": 2.6
+            "percent": 2.5
           }
         ],
         "event": [
           {
             "key": "cold_snap",
             "name": "Cold Snap",
-            "votes": 15,
-            "percent": 39.5
+            "votes": 16,
+            "percent": 41
           },
           {
             "key": "electromagnetic_storm",
             "name": "Electromagnetic Storm",
             "votes": 8,
-            "percent": 21.1
+            "percent": 20.5
           },
           {
             "key": "night_raid",
             "name": "Night Raid",
             "votes": 5,
-            "percent": 13.2
+            "percent": 12.8
           },
           {
             "key": "locked_gate",
             "name": "Locked Gate",
             "votes": 4,
-            "percent": 10.5
+            "percent": 10.3
           },
           {
             "key": "close_scrutiny",
             "name": "Close Scrutiny",
             "votes": 2,
-            "percent": 5.3
+            "percent": 5.1
           },
           {
             "key": "hidden_bunker",
             "name": "Hidden Bunker",
             "votes": 2,
-            "percent": 5.3
+            "percent": 5.1
           },
           {
             "key": "hurricane",
             "name": "Hurricane",
             "votes": 2,
-            "percent": 5.3
+            "percent": 5.1
           }
         ]
       }
@@ -27216,30 +27240,30 @@
     "extended-light-mag-iii": {
       "itemId": "extended-light-mag-iii-recipe",
       "available": true,
-      "totalVotes": 184,
+      "totalVotes": 187,
       "totals": {
-        "container": 58,
-        "map": 66,
-        "event": 60
+        "container": 59,
+        "map": 67,
+        "event": 61
       },
       "top": {
         "container": {
           "key": "breachable_container",
           "name": "Breachable Container",
-          "votes": 19,
-          "percent": 32.8
+          "votes": 20,
+          "percent": 33.9
         },
         "map": {
           "key": "blue-gate",
           "name": "Blue Gate",
           "votes": 23,
-          "percent": 34.8
+          "percent": 34.3
         },
         "event": {
           "key": "electromagnetic_storm",
           "name": "Electromagnetic Storm",
-          "votes": 16,
-          "percent": 26.7
+          "votes": 17,
+          "percent": 27.9
         }
       },
       "groups": {
@@ -27247,26 +27271,26 @@
           {
             "key": "breachable_container",
             "name": "Breachable Container",
-            "votes": 19,
-            "percent": 32.8
+            "votes": 20,
+            "percent": 33.9
           },
           {
             "key": "base_container",
             "name": "Container",
             "votes": 17,
-            "percent": 29.3
+            "percent": 28.8
           },
           {
             "key": "locker",
             "name": "Lockers",
             "votes": 11,
-            "percent": 19
+            "percent": 18.6
           },
           {
             "key": "box",
             "name": "Boxes",
             "votes": 10,
-            "percent": 17.2
+            "percent": 16.9
           },
           {
             "key": "security_breach",
@@ -27280,25 +27304,25 @@
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 23,
-            "percent": 34.8
+            "percent": 34.3
           },
           {
             "key": "dam",
             "name": "Dam Battlegrounds",
-            "votes": 17,
-            "percent": 25.8
+            "votes": 18,
+            "percent": 26.9
           },
           {
             "key": "buried-city",
             "name": "Buried City",
             "votes": 11,
-            "percent": 16.7
+            "percent": 16.4
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
             "votes": 11,
-            "percent": 16.7
+            "percent": 16.4
           },
           {
             "key": "stella-montis",
@@ -27323,32 +27347,32 @@
           {
             "key": "electromagnetic_storm",
             "name": "Electromagnetic Storm",
-            "votes": 16,
-            "percent": 26.7
+            "votes": 17,
+            "percent": 27.9
           },
           {
             "key": "cold_snap",
             "name": "Cold Snap",
             "votes": 14,
-            "percent": 23.3
+            "percent": 23
           },
           {
             "key": "night_raid",
             "name": "Night Raid",
             "votes": 11,
-            "percent": 18.3
+            "percent": 18
           },
           {
             "key": "hurricane",
             "name": "Hurricane",
             "votes": 9,
-            "percent": 15
+            "percent": 14.8
           },
           {
             "key": "locked_gate",
             "name": "Locked Gate",
             "votes": 8,
-            "percent": 13.3
+            "percent": 13.1
           },
           {
             "key": "hidden_bunker",
@@ -27852,30 +27876,30 @@
     "extended-shotgun-mag-iii": {
       "itemId": "extended-shotgun-mag-iii-recipe",
       "available": true,
-      "totalVotes": 128,
+      "totalVotes": 131,
       "totals": {
-        "container": 50,
-        "map": 38,
-        "event": 40
+        "container": 51,
+        "map": 39,
+        "event": 41
       },
       "top": {
         "container": {
           "key": "base_container",
           "name": "Container",
-          "votes": 17,
-          "percent": 34
+          "votes": 18,
+          "percent": 35.3
         },
         "map": {
           "key": "dam",
           "name": "Dam Battlegrounds",
           "votes": 14,
-          "percent": 36.8
+          "percent": 35.9
         },
         "event": {
           "key": "cold_snap",
           "name": "Cold Snap",
-          "votes": 13,
-          "percent": 32.5
+          "votes": 14,
+          "percent": 34.1
         }
       },
       "groups": {
@@ -27883,32 +27907,32 @@
           {
             "key": "base_container",
             "name": "Container",
-            "votes": 17,
-            "percent": 34
+            "votes": 18,
+            "percent": 35.3
           },
           {
             "key": "locker",
             "name": "Lockers",
             "votes": 14,
-            "percent": 28
+            "percent": 27.5
           },
           {
             "key": "breachable_container",
             "name": "Breachable Container",
             "votes": 10,
-            "percent": 20
+            "percent": 19.6
           },
           {
             "key": "box",
             "name": "Boxes",
             "votes": 5,
-            "percent": 10
+            "percent": 9.8
           },
           {
             "key": "basket",
             "name": "Baskets",
             "votes": 2,
-            "percent": 4
+            "percent": 3.9
           },
           {
             "key": "arc_probe",
@@ -27928,25 +27952,31 @@
             "key": "dam",
             "name": "Dam Battlegrounds",
             "votes": 14,
-            "percent": 36.8
+            "percent": 35.9
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
             "votes": 9,
-            "percent": 23.7
+            "percent": 23.1
           },
           {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 7,
-            "percent": 18.4
+            "percent": 17.9
           },
           {
             "key": "buried-city",
             "name": "Buried City",
             "votes": 7,
-            "percent": 18.4
+            "percent": 17.9
+          },
+          {
+            "key": "pendola-pass",
+            "name": "Pendola Pass",
+            "votes": 1,
+            "percent": 2.6
           },
           {
             "key": "stella-montis",
@@ -27959,32 +27989,32 @@
           {
             "key": "cold_snap",
             "name": "Cold Snap",
-            "votes": 13,
-            "percent": 32.5
+            "votes": 14,
+            "percent": 34.1
           },
           {
             "key": "hurricane",
             "name": "Hurricane",
             "votes": 9,
-            "percent": 22.5
+            "percent": 22
           },
           {
             "key": "electromagnetic_storm",
             "name": "Electromagnetic Storm",
             "votes": 8,
-            "percent": 20
+            "percent": 19.5
           },
           {
             "key": "night_raid",
             "name": "Night Raid",
             "votes": 8,
-            "percent": 20
+            "percent": 19.5
           },
           {
             "key": "hidden_bunker",
             "name": "Hidden Bunker",
             "votes": 2,
-            "percent": 5
+            "percent": 4.9
           }
         ]
       }
@@ -30904,29 +30934,29 @@
     "fossilized-lightning": {
       "itemId": "fossilized-lightning",
       "available": true,
-      "totalVotes": 113,
+      "totalVotes": 117,
       "totals": {
-        "container": 22,
-        "map": 48,
-        "event": 43
+        "container": 23,
+        "map": 50,
+        "event": 44
       },
       "top": {
         "container": {
           "key": "bag",
           "name": "Bags",
-          "votes": 19,
-          "percent": 86.4
+          "votes": 20,
+          "percent": 87
         },
         "map": {
           "key": "dam",
           "name": "Dam Battlegrounds",
-          "votes": 26,
-          "percent": 54.2
+          "votes": 27,
+          "percent": 54
         },
         "event": {
           "key": "electromagnetic_storm",
           "name": "Electromagnetic Storm",
-          "votes": 42,
+          "votes": 43,
           "percent": 97.7
         }
       },
@@ -30935,65 +30965,65 @@
           {
             "key": "bag",
             "name": "Bags",
-            "votes": 19,
-            "percent": 86.4
+            "votes": 20,
+            "percent": 87
           },
           {
             "key": "basket",
             "name": "Baskets",
             "votes": 2,
-            "percent": 9.1
+            "percent": 8.7
           },
           {
             "key": "ammo_crate",
             "name": "Ammo Crate",
             "votes": 1,
-            "percent": 4.5
+            "percent": 4.3
           }
         ],
         "map": [
           {
             "key": "dam",
             "name": "Dam Battlegrounds",
-            "votes": 26,
-            "percent": 54.2
+            "votes": 27,
+            "percent": 54
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
             "votes": 10,
-            "percent": 20.8
+            "percent": 20
           },
           {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 6,
-            "percent": 12.5
+            "percent": 12
           },
           {
             "key": "stella-montis",
             "name": "Stella Montis",
-            "votes": 3,
-            "percent": 6.3
+            "votes": 4,
+            "percent": 8
           },
           {
             "key": "buried-city",
             "name": "Buried City",
             "votes": 2,
-            "percent": 4.2
+            "percent": 4
           },
           {
             "key": "pendola-pass",
             "name": "Pendola Pass",
             "votes": 1,
-            "percent": 2.1
+            "percent": 2
           }
         ],
         "event": [
           {
             "key": "electromagnetic_storm",
             "name": "Electromagnetic Storm",
-            "votes": 42,
+            "votes": 43,
             "percent": 97.7
           },
           {
@@ -31202,24 +31232,24 @@
     "fried-motherboard": {
       "itemId": "fried-motherboard",
       "available": true,
-      "totalVotes": 78,
+      "totalVotes": 80,
       "totals": {
-        "container": 21,
-        "map": 27,
+        "container": 22,
+        "map": 28,
         "event": 30
       },
       "top": {
         "container": {
           "key": "breachable_container",
           "name": "Breachable Container",
-          "votes": 15,
-          "percent": 71.4
+          "votes": 16,
+          "percent": 72.7
         },
         "map": {
           "key": "dam",
           "name": "Dam Battlegrounds",
           "votes": 9,
-          "percent": 33.3
+          "percent": 32.1
         },
         "event": {
           "key": "cold_snap",
@@ -31233,14 +31263,14 @@
           {
             "key": "breachable_container",
             "name": "Breachable Container",
-            "votes": 15,
-            "percent": 71.4
+            "votes": 16,
+            "percent": 72.7
           },
           {
             "key": "base_container",
             "name": "Container",
             "votes": 6,
-            "percent": 28.6
+            "percent": 27.3
           }
         ],
         "map": [
@@ -31248,31 +31278,37 @@
             "key": "dam",
             "name": "Dam Battlegrounds",
             "votes": 9,
-            "percent": 33.3
+            "percent": 32.1
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
             "votes": 6,
-            "percent": 22.2
+            "percent": 21.4
           },
           {
             "key": "buried-city",
             "name": "Buried City",
             "votes": 5,
-            "percent": 18.5
+            "percent": 17.9
           },
           {
             "key": "stella-montis",
             "name": "Stella Montis",
             "votes": 4,
-            "percent": 14.8
+            "percent": 14.3
           },
           {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 3,
-            "percent": 11.1
+            "percent": 10.7
+          },
+          {
+            "key": "pendola-pass",
+            "name": "Pendola Pass",
+            "votes": 1,
+            "percent": 3.6
           }
         ],
         "event": [
@@ -37186,10 +37222,10 @@
     "industrial-battery": {
       "itemId": "industrial-battery",
       "available": true,
-      "totalVotes": 113,
+      "totalVotes": 115,
       "totals": {
-        "container": 53,
-        "map": 40,
+        "container": 54,
+        "map": 41,
         "event": 20
       },
       "top": {
@@ -37197,13 +37233,13 @@
           "key": "car",
           "name": "Cars",
           "votes": 36,
-          "percent": 67.9
+          "percent": 66.7
         },
         "map": {
           "key": "dam",
           "name": "Dam Battlegrounds",
-          "votes": 28,
-          "percent": 70
+          "votes": 29,
+          "percent": 70.7
         },
         "event": {
           "key": "hurricane",
@@ -37218,13 +37254,13 @@
             "key": "car",
             "name": "Cars",
             "votes": 36,
-            "percent": 67.9
+            "percent": 66.7
           },
           {
             "key": "breachable_container",
             "name": "Breachable Container",
-            "votes": 15,
-            "percent": 28.3
+            "votes": 16,
+            "percent": 29.6
           },
           {
             "key": "base_container",
@@ -37243,38 +37279,38 @@
           {
             "key": "dam",
             "name": "Dam Battlegrounds",
-            "votes": 28,
-            "percent": 70
+            "votes": 29,
+            "percent": 70.7
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
             "votes": 5,
-            "percent": 12.5
+            "percent": 12.2
           },
           {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 2,
-            "percent": 5
+            "percent": 4.9
           },
           {
             "key": "buried-city",
             "name": "Buried City",
             "votes": 2,
-            "percent": 5
+            "percent": 4.9
           },
           {
             "key": "stella-montis",
             "name": "Stella Montis",
             "votes": 2,
-            "percent": 5
+            "percent": 4.9
           },
           {
             "key": "pendola-pass",
             "name": "Pendola Pass",
             "votes": 1,
-            "percent": 2.5
+            "percent": 2.4
           }
         ],
         "event": [
@@ -37586,30 +37622,30 @@
     "insulation-roll": {
       "itemId": "insulation-roll",
       "available": true,
-      "totalVotes": 73,
+      "totalVotes": 76,
       "totals": {
-        "container": 29,
-        "map": 33,
-        "event": 11
+        "container": 30,
+        "map": 34,
+        "event": 12
       },
       "top": {
         "container": {
           "key": "box",
           "name": "Boxes",
-          "votes": 8,
-          "percent": 27.6
+          "votes": 9,
+          "percent": 30
         },
         "map": {
           "key": "pendola-pass",
           "name": "Pendola Pass",
-          "votes": 27,
-          "percent": 81.8
+          "votes": 28,
+          "percent": 82.4
         },
         "event": {
           "key": "day_raid",
           "name": "Day Raid (Standard)",
-          "votes": 10,
-          "percent": 90.9
+          "votes": 11,
+          "percent": 91.7
         }
       },
       "groups": {
@@ -37617,156 +37653,156 @@
           {
             "key": "box",
             "name": "Boxes",
-            "votes": 8,
-            "percent": 27.6
+            "votes": 9,
+            "percent": 30
           },
           {
             "key": "android",
             "name": "Android",
             "votes": 3,
-            "percent": 10.3
+            "percent": 10
           },
           {
             "key": "bag",
             "name": "Bags",
             "votes": 2,
-            "percent": 6.9
+            "percent": 6.7
           },
           {
             "key": "breachable_container",
             "name": "Breachable Container",
             "votes": 2,
-            "percent": 6.9
+            "percent": 6.7
           },
           {
             "key": "ammo_crate",
             "name": "Ammo Crate",
             "votes": 1,
-            "percent": 3.4
+            "percent": 3.3
           },
           {
             "key": "arc_courier",
             "name": "Arc Courier",
             "votes": 1,
-            "percent": 3.4
+            "percent": 3.3
           },
           {
             "key": "arc_husk",
             "name": "Arc Husk",
             "votes": 1,
-            "percent": 3.4
+            "percent": 3.3
           },
           {
             "key": "arc_probe",
             "name": "Arc Probe",
             "votes": 1,
-            "percent": 3.4
+            "percent": 3.3
           },
           {
             "key": "baron_husk",
             "name": "Baron Husk",
             "votes": 1,
-            "percent": 3.4
+            "percent": 3.3
           },
           {
             "key": "basket",
             "name": "Baskets",
             "votes": 1,
-            "percent": 3.4
+            "percent": 3.3
           },
           {
             "key": "car",
             "name": "Cars",
             "votes": 1,
-            "percent": 3.4
+            "percent": 3.3
           },
           {
             "key": "base_container",
             "name": "Container",
             "votes": 1,
-            "percent": 3.4
+            "percent": 3.3
           },
           {
             "key": "utility_crate",
             "name": "Grenade Tube",
             "votes": 1,
-            "percent": 3.4
+            "percent": 3.3
           },
           {
             "key": "locker",
             "name": "Lockers",
             "votes": 1,
-            "percent": 3.4
+            "percent": 3.3
           },
           {
             "key": "med_crate",
             "name": "Med Crate",
             "votes": 1,
-            "percent": 3.4
+            "percent": 3.3
           },
           {
             "key": "raider_cache",
             "name": "Raider Cache",
             "votes": 1,
-            "percent": 3.4
+            "percent": 3.3
           },
           {
             "key": "security_breach",
             "name": "Security Breach",
             "votes": 1,
-            "percent": 3.4
+            "percent": 3.3
           },
           {
             "key": "weapon_case",
             "name": "Weapon Case",
             "votes": 1,
-            "percent": 3.4
+            "percent": 3.3
           }
         ],
         "map": [
           {
             "key": "pendola-pass",
             "name": "Pendola Pass",
-            "votes": 27,
-            "percent": 81.8
+            "votes": 28,
+            "percent": 82.4
           },
           {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 2,
-            "percent": 6.1
+            "percent": 5.9
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
             "votes": 2,
-            "percent": 6.1
+            "percent": 5.9
           },
           {
             "key": "buried-city",
             "name": "Buried City",
             "votes": 1,
-            "percent": 3
+            "percent": 2.9
           },
           {
             "key": "dam",
             "name": "Dam Battlegrounds",
             "votes": 1,
-            "percent": 3
+            "percent": 2.9
           }
         ],
         "event": [
           {
             "key": "day_raid",
             "name": "Day Raid (Standard)",
-            "votes": 10,
-            "percent": 90.9
+            "votes": 11,
+            "percent": 91.7
           },
           {
             "key": "night_raid",
             "name": "Night Raid",
             "votes": 1,
-            "percent": 9.1
+            "percent": 8.3
           }
         ]
       }
@@ -38110,30 +38146,30 @@
     "jupiter": {
       "itemId": "jupiter-i-recipe",
       "available": true,
-      "totalVotes": 132,
+      "totalVotes": 135,
       "totals": {
-        "container": 26,
-        "map": 60,
-        "event": 46
+        "container": 27,
+        "map": 61,
+        "event": 47
       },
       "top": {
         "container": {
           "key": "breachable_container",
           "name": "Breachable Container",
           "votes": 17,
-          "percent": 65.4
+          "percent": 63
         },
         "map": {
           "key": "dam",
           "name": "Dam Battlegrounds",
-          "votes": 26,
-          "percent": 43.3
+          "votes": 27,
+          "percent": 44.3
         },
         "event": {
           "key": "harvester",
           "name": "Harvester",
           "votes": 43,
-          "percent": 93.5
+          "percent": 91.5
         }
       },
       "groups": {
@@ -38142,57 +38178,57 @@
             "key": "breachable_container",
             "name": "Breachable Container",
             "votes": 17,
-            "percent": 65.4
+            "percent": 63
           },
           {
             "key": "raider_cache",
             "name": "Raider Cache",
             "votes": 4,
-            "percent": 15.4
+            "percent": 14.8
           },
           {
             "key": "base_container",
             "name": "Container",
-            "votes": 2,
-            "percent": 7.7
+            "votes": 3,
+            "percent": 11.1
           },
           {
             "key": "weapon_case",
             "name": "Weapon Case",
             "votes": 2,
-            "percent": 7.7
+            "percent": 7.4
           },
           {
             "key": "locker",
             "name": "Lockers",
             "votes": 1,
-            "percent": 3.8
+            "percent": 3.7
           }
         ],
         "map": [
           {
             "key": "dam",
             "name": "Dam Battlegrounds",
-            "votes": 26,
-            "percent": 43.3
+            "votes": 27,
+            "percent": 44.3
           },
           {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 21,
-            "percent": 35
+            "percent": 34.4
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
             "votes": 12,
-            "percent": 20
+            "percent": 19.7
           },
           {
             "key": "buried-city",
             "name": "Buried City",
             "votes": 1,
-            "percent": 1.7
+            "percent": 1.6
           }
         ],
         "event": [
@@ -38200,7 +38236,7 @@
             "key": "harvester",
             "name": "Harvester",
             "votes": 43,
-            "percent": 93.5
+            "percent": 91.5
           },
           {
             "key": "hurricane",
@@ -38211,8 +38247,8 @@
           {
             "key": "night_raid",
             "name": "Night Raid",
-            "votes": 1,
-            "percent": 2.2
+            "votes": 2,
+            "percent": 4.3
           }
         ]
       }
@@ -38342,24 +38378,24 @@
     "kinetic-converter": {
       "itemId": "kinetic-converter",
       "available": true,
-      "totalVotes": 321,
+      "totalVotes": 325,
       "totals": {
-        "container": 117,
-        "map": 131,
+        "container": 118,
+        "map": 134,
         "event": 73
       },
       "top": {
         "container": {
           "key": "base_container",
           "name": "Container",
-          "votes": 70,
-          "percent": 59.8
+          "votes": 71,
+          "percent": 60.2
         },
         "map": {
           "key": "buried-city",
           "name": "Buried City",
-          "votes": 52,
-          "percent": 39.7
+          "votes": 54,
+          "percent": 40.3
         },
         "event": {
           "key": "night_raid",
@@ -38373,32 +38409,32 @@
           {
             "key": "base_container",
             "name": "Container",
-            "votes": 70,
-            "percent": 59.8
+            "votes": 71,
+            "percent": 60.2
           },
           {
             "key": "breachable_container",
             "name": "Breachable Container",
             "votes": 22,
-            "percent": 18.8
+            "percent": 18.6
           },
           {
             "key": "locker",
             "name": "Lockers",
             "votes": 13,
-            "percent": 11.1
+            "percent": 11
           },
           {
             "key": "bag",
             "name": "Bags",
             "votes": 3,
-            "percent": 2.6
+            "percent": 2.5
           },
           {
             "key": "security_breach",
             "name": "Security Breach",
             "votes": 3,
-            "percent": 2.6
+            "percent": 2.5
           },
           {
             "key": "car",
@@ -38410,63 +38446,63 @@
             "key": "baron_husk",
             "name": "Baron Husk",
             "votes": 1,
-            "percent": 0.9
+            "percent": 0.8
           },
           {
             "key": "basket",
             "name": "Baskets",
             "votes": 1,
-            "percent": 0.9
+            "percent": 0.8
           },
           {
             "key": "med_crate",
             "name": "Med Crate",
             "votes": 1,
-            "percent": 0.9
+            "percent": 0.8
           },
           {
             "key": "weapon_case",
             "name": "Weapon Case",
             "votes": 1,
-            "percent": 0.9
+            "percent": 0.8
           }
         ],
         "map": [
           {
             "key": "buried-city",
             "name": "Buried City",
-            "votes": 52,
-            "percent": 39.7
+            "votes": 54,
+            "percent": 40.3
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
-            "votes": 23,
-            "percent": 17.6
+            "votes": 24,
+            "percent": 17.9
           },
           {
             "key": "dam",
             "name": "Dam Battlegrounds",
             "votes": 22,
-            "percent": 16.8
+            "percent": 16.4
           },
           {
             "key": "stella-montis",
             "name": "Stella Montis",
             "votes": 16,
-            "percent": 12.2
+            "percent": 11.9
           },
           {
             "key": "riven-tides",
             "name": "Riven Tides",
             "votes": 10,
-            "percent": 7.6
+            "percent": 7.5
           },
           {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 6,
-            "percent": 4.6
+            "percent": 4.5
           },
           {
             "key": "pendola-pass",
@@ -41666,30 +41702,30 @@
     "looting-mk-3-survivor": {
       "itemId": "looting-mk-3-survivor-blueprint",
       "available": true,
-      "totalVotes": 1477,
+      "totalVotes": 1486,
       "totals": {
-        "container": 541,
-        "map": 588,
-        "event": 348
+        "container": 543,
+        "map": 592,
+        "event": 351
       },
       "top": {
         "container": {
           "key": "base_container",
           "name": "Container",
-          "votes": 351,
-          "percent": 64.9
+          "votes": 353,
+          "percent": 65
         },
         "map": {
           "key": "blue-gate",
           "name": "Blue Gate",
-          "votes": 213,
-          "percent": 36.2
+          "votes": 214,
+          "percent": 36.1
         },
         "event": {
           "key": "night_raid",
           "name": "Night Raid",
-          "votes": 162,
-          "percent": 46.6
+          "votes": 164,
+          "percent": 46.7
         }
       },
       "groups": {
@@ -41697,8 +41733,8 @@
           {
             "key": "base_container",
             "name": "Container",
-            "votes": 351,
-            "percent": 64.9
+            "votes": 353,
+            "percent": 65
           },
           {
             "key": "locker",
@@ -41710,7 +41746,7 @@
             "key": "box",
             "name": "Boxes",
             "votes": 49,
-            "percent": 9.1
+            "percent": 9
           },
           {
             "key": "med_crate",
@@ -41722,7 +41758,7 @@
             "key": "breachable_container",
             "name": "Breachable Container",
             "votes": 16,
-            "percent": 3
+            "percent": 2.9
           },
           {
             "key": "arc_courier",
@@ -41807,32 +41843,32 @@
           {
             "key": "blue-gate",
             "name": "Blue Gate",
-            "votes": 213,
-            "percent": 36.2
+            "votes": 214,
+            "percent": 36.1
           },
           {
             "key": "stella-montis",
             "name": "Stella Montis",
-            "votes": 175,
-            "percent": 29.8
+            "votes": 177,
+            "percent": 29.9
           },
           {
             "key": "buried-city",
             "name": "Buried City",
-            "votes": 107,
+            "votes": 108,
             "percent": 18.2
           },
           {
             "key": "dam",
             "name": "Dam Battlegrounds",
             "votes": 60,
-            "percent": 10.2
+            "percent": 10.1
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
             "votes": 25,
-            "percent": 4.3
+            "percent": 4.2
           },
           {
             "key": "pendola-pass",
@@ -41851,38 +41887,38 @@
           {
             "key": "night_raid",
             "name": "Night Raid",
-            "votes": 162,
-            "percent": 46.6
+            "votes": 164,
+            "percent": 46.7
           },
           {
             "key": "cold_snap",
             "name": "Cold Snap",
-            "votes": 33,
-            "percent": 9.5
+            "votes": 34,
+            "percent": 9.7
           },
           {
             "key": "electromagnetic_storm",
             "name": "Electromagnetic Storm",
             "votes": 30,
-            "percent": 8.6
+            "percent": 8.5
           },
           {
             "key": "harvester",
             "name": "Harvester",
             "votes": 18,
-            "percent": 5.2
+            "percent": 5.1
           },
           {
             "key": "hurricane",
             "name": "Hurricane",
             "votes": 18,
-            "percent": 5.2
+            "percent": 5.1
           },
           {
             "key": "matriarch",
             "name": "Matriarch",
             "votes": 18,
-            "percent": 5.2
+            "percent": 5.1
           },
           {
             "key": "day_raid",
@@ -44147,21 +44183,33 @@
     },
     "mobile-fire-grip-fittings": {
       "itemId": "mobile-fire-grip-fittings",
-      "available": false,
-      "totalVotes": 0,
+      "available": true,
+      "totalVotes": 1,
       "totals": {
         "container": 0,
-        "map": 0,
+        "map": 1,
         "event": 0
       },
       "top": {
         "container": null,
-        "map": null,
+        "map": {
+          "key": "pendola-pass",
+          "name": "Pendola Pass",
+          "votes": 1,
+          "percent": 100
+        },
         "event": null
       },
       "groups": {
         "container": [],
-        "map": [],
+        "map": [
+          {
+            "key": "pendola-pass",
+            "name": "Pendola Pass",
+            "votes": 1,
+            "percent": 100
+          }
+        ],
         "event": []
       }
     },
@@ -45214,30 +45262,30 @@
     "muzzle-brake-iii": {
       "itemId": "muzzle-brake-iii-recipe",
       "available": true,
-      "totalVotes": 85,
+      "totalVotes": 88,
       "totals": {
-        "container": 27,
-        "map": 31,
-        "event": 27
+        "container": 28,
+        "map": 32,
+        "event": 28
       },
       "top": {
         "container": {
           "key": "base_container",
           "name": "Container",
-          "votes": 20,
-          "percent": 74.1
+          "votes": 21,
+          "percent": 75
         },
         "map": {
           "key": "dam",
           "name": "Dam Battlegrounds",
-          "votes": 13,
-          "percent": 41.9
+          "votes": 14,
+          "percent": 43.8
         },
         "event": {
           "key": "cold_snap",
           "name": "Cold Snap",
-          "votes": 9,
-          "percent": 33.3
+          "votes": 10,
+          "percent": 35.7
         }
       },
       "groups": {
@@ -45245,78 +45293,78 @@
           {
             "key": "base_container",
             "name": "Container",
-            "votes": 20,
-            "percent": 74.1
+            "votes": 21,
+            "percent": 75
           },
           {
             "key": "breachable_container",
             "name": "Breachable Container",
             "votes": 4,
-            "percent": 14.8
+            "percent": 14.3
           },
           {
             "key": "locker",
             "name": "Lockers",
             "votes": 3,
-            "percent": 11.1
+            "percent": 10.7
           }
         ],
         "map": [
           {
             "key": "dam",
             "name": "Dam Battlegrounds",
-            "votes": 13,
-            "percent": 41.9
+            "votes": 14,
+            "percent": 43.8
           },
           {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 7,
-            "percent": 22.6
+            "percent": 21.9
           },
           {
             "key": "buried-city",
             "name": "Buried City",
             "votes": 6,
-            "percent": 19.4
+            "percent": 18.8
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
             "votes": 5,
-            "percent": 16.1
+            "percent": 15.6
           }
         ],
         "event": [
           {
             "key": "cold_snap",
             "name": "Cold Snap",
-            "votes": 9,
-            "percent": 33.3
+            "votes": 10,
+            "percent": 35.7
           },
           {
             "key": "electromagnetic_storm",
             "name": "Electromagnetic Storm",
             "votes": 8,
-            "percent": 29.6
+            "percent": 28.6
           },
           {
             "key": "hurricane",
             "name": "Hurricane",
             "votes": 4,
-            "percent": 14.8
+            "percent": 14.3
           },
           {
             "key": "night_raid",
             "name": "Night Raid",
             "votes": 4,
-            "percent": 14.8
+            "percent": 14.3
           },
           {
             "key": "hidden_bunker",
             "name": "Hidden Bunker",
             "votes": 2,
-            "percent": 7.4
+            "percent": 7.1
           }
         ]
       }
@@ -49896,9 +49944,9 @@
     "prickly-pear": {
       "itemId": "prickly-pear",
       "available": true,
-      "totalVotes": 53,
+      "totalVotes": 54,
       "totals": {
-        "container": 8,
+        "container": 9,
         "map": 33,
         "event": 12
       },
@@ -49906,7 +49954,7 @@
         "container": {
           "key": "basket",
           "name": "Baskets",
-          "votes": 8,
+          "votes": 9,
           "percent": 100
         },
         "map": {
@@ -49927,7 +49975,7 @@
           {
             "key": "basket",
             "name": "Baskets",
-            "votes": 8,
+            "votes": 9,
             "percent": 100
           }
         ],
@@ -50140,24 +50188,24 @@
     "processor": {
       "itemId": "processor",
       "available": true,
-      "totalVotes": 37,
+      "totalVotes": 39,
       "totals": {
-        "container": 16,
-        "map": 19,
+        "container": 17,
+        "map": 20,
         "event": 2
       },
       "top": {
         "container": {
           "key": "breachable_container",
           "name": "Breachable Container",
-          "votes": 13,
-          "percent": 81.3
+          "votes": 14,
+          "percent": 82.4
         },
         "map": {
           "key": "spaceport",
           "name": "The Spaceport",
           "votes": 10,
-          "percent": 52.6
+          "percent": 50
         },
         "event": {
           "key": "night_raid",
@@ -50171,20 +50219,20 @@
           {
             "key": "breachable_container",
             "name": "Breachable Container",
-            "votes": 13,
-            "percent": 81.3
+            "votes": 14,
+            "percent": 82.4
           },
           {
             "key": "base_container",
             "name": "Container",
             "votes": 2,
-            "percent": 12.5
+            "percent": 11.8
           },
           {
             "key": "bag",
             "name": "Bags",
             "votes": 1,
-            "percent": 6.3
+            "percent": 5.9
           }
         ],
         "map": [
@@ -50192,37 +50240,43 @@
             "key": "spaceport",
             "name": "The Spaceport",
             "votes": 10,
-            "percent": 52.6
+            "percent": 50
           },
           {
             "key": "stella-montis",
             "name": "Stella Montis",
             "votes": 5,
-            "percent": 26.3
+            "percent": 25
           },
           {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 1,
-            "percent": 5.3
+            "percent": 5
           },
           {
             "key": "buried-city",
             "name": "Buried City",
             "votes": 1,
-            "percent": 5.3
+            "percent": 5
           },
           {
             "key": "dam",
             "name": "Dam Battlegrounds",
             "votes": 1,
-            "percent": 5.3
+            "percent": 5
+          },
+          {
+            "key": "pendola-pass",
+            "name": "Pendola Pass",
+            "votes": 1,
+            "percent": 5
           },
           {
             "key": "riven-tides",
             "name": "Riven Tides",
             "votes": 1,
-            "percent": 5.3
+            "percent": 5
           }
         ],
         "event": [
@@ -50626,30 +50680,30 @@
     "queen-reactor": {
       "itemId": "queen-reactor",
       "available": true,
-      "totalVotes": 209,
+      "totalVotes": 213,
       "totals": {
-        "container": 70,
-        "map": 65,
-        "event": 74
+        "container": 71,
+        "map": 66,
+        "event": 76
       },
       "top": {
         "container": {
           "key": "arc_husk",
           "name": "Arc Husk",
-          "votes": 28,
-          "percent": 40
+          "votes": 29,
+          "percent": 40.8
         },
         "map": {
           "key": "dam",
           "name": "Dam Battlegrounds",
-          "votes": 27,
-          "percent": 41.5
+          "votes": 28,
+          "percent": 42.4
         },
         "event": {
           "key": "harvester",
           "name": "Harvester",
-          "votes": 58,
-          "percent": 78.4
+          "votes": 59,
+          "percent": 77.6
         }
       },
       "groups": {
@@ -50657,142 +50711,142 @@
           {
             "key": "arc_husk",
             "name": "Arc Husk",
-            "votes": 28,
-            "percent": 40
+            "votes": 29,
+            "percent": 40.8
           },
           {
             "key": "ammo_crate",
             "name": "Ammo Crate",
             "votes": 6,
-            "percent": 8.6
+            "percent": 8.5
           },
           {
             "key": "android",
             "name": "Android",
             "votes": 5,
-            "percent": 7.1
+            "percent": 7
           },
           {
             "key": "weapon_case",
             "name": "Weapon Case",
             "votes": 3,
-            "percent": 4.3
+            "percent": 4.2
           },
           {
             "key": "arc_courier",
             "name": "Arc Courier",
             "votes": 2,
-            "percent": 2.9
+            "percent": 2.8
           },
           {
             "key": "arc_probe",
             "name": "Arc Probe",
             "votes": 2,
-            "percent": 2.9
+            "percent": 2.8
           },
           {
             "key": "bag",
             "name": "Bags",
             "votes": 2,
-            "percent": 2.9
+            "percent": 2.8
           },
           {
             "key": "baron_husk",
             "name": "Baron Husk",
             "votes": 2,
-            "percent": 2.9
+            "percent": 2.8
           },
           {
             "key": "basket",
             "name": "Baskets",
             "votes": 2,
-            "percent": 2.9
+            "percent": 2.8
           },
           {
             "key": "box",
             "name": "Boxes",
             "votes": 2,
-            "percent": 2.9
+            "percent": 2.8
           },
           {
             "key": "breachable_container",
             "name": "Breachable Container",
             "votes": 2,
-            "percent": 2.9
+            "percent": 2.8
           },
           {
             "key": "car",
             "name": "Cars",
             "votes": 2,
-            "percent": 2.9
+            "percent": 2.8
           },
           {
             "key": "base_container",
             "name": "Container",
             "votes": 2,
-            "percent": 2.9
+            "percent": 2.8
           },
           {
             "key": "utility_crate",
             "name": "Grenade Tube",
             "votes": 2,
-            "percent": 2.9
+            "percent": 2.8
           },
           {
             "key": "locker",
             "name": "Lockers",
             "votes": 2,
-            "percent": 2.9
+            "percent": 2.8
           },
           {
             "key": "med_crate",
             "name": "Med Crate",
             "votes": 2,
-            "percent": 2.9
+            "percent": 2.8
           },
           {
             "key": "raider_cache",
             "name": "Raider Cache",
             "votes": 2,
-            "percent": 2.9
+            "percent": 2.8
           },
           {
             "key": "security_breach",
             "name": "Security Breach",
             "votes": 2,
-            "percent": 2.9
+            "percent": 2.8
           }
         ],
         "map": [
           {
             "key": "dam",
             "name": "Dam Battlegrounds",
-            "votes": 27,
-            "percent": 41.5
+            "votes": 28,
+            "percent": 42.4
           },
           {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 17,
-            "percent": 26.2
+            "percent": 25.8
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
             "votes": 12,
-            "percent": 18.5
+            "percent": 18.2
           },
           {
             "key": "buried-city",
             "name": "Buried City",
             "votes": 4,
-            "percent": 6.2
+            "percent": 6.1
           },
           {
             "key": "stella-montis",
             "name": "Stella Montis",
             "votes": 4,
-            "percent": 6.2
+            "percent": 6.1
           },
           {
             "key": "riven-tides",
@@ -50805,98 +50859,98 @@
           {
             "key": "harvester",
             "name": "Harvester",
-            "votes": 58,
-            "percent": 78.4
+            "votes": 59,
+            "percent": 77.6
+          },
+          {
+            "key": "cold_snap",
+            "name": "Cold Snap",
+            "votes": 2,
+            "percent": 2.6
           },
           {
             "key": "matriarch",
             "name": "Matriarch",
             "votes": 2,
-            "percent": 2.7
+            "percent": 2.6
           },
           {
             "key": "beachcombing",
             "name": "Beachcombing",
             "votes": 1,
-            "percent": 1.4
+            "percent": 1.3
           },
           {
             "key": "bird_city",
             "name": "Bird City",
             "votes": 1,
-            "percent": 1.4
+            "percent": 1.3
           },
           {
             "key": "close_scrutiny",
             "name": "Close Scrutiny",
             "votes": 1,
-            "percent": 1.4
-          },
-          {
-            "key": "cold_snap",
-            "name": "Cold Snap",
-            "votes": 1,
-            "percent": 1.4
+            "percent": 1.3
           },
           {
             "key": "electromagnetic_storm",
             "name": "Electromagnetic Storm",
             "votes": 1,
-            "percent": 1.4
+            "percent": 1.3
           },
           {
             "key": "hidden_bunker",
             "name": "Hidden Bunker",
             "votes": 1,
-            "percent": 1.4
+            "percent": 1.3
           },
           {
             "key": "hurricane",
             "name": "Hurricane",
             "votes": 1,
-            "percent": 1.4
+            "percent": 1.3
           },
           {
             "key": "husk_graveyard",
             "name": "Husk Graveyard",
             "votes": 1,
-            "percent": 1.4
+            "percent": 1.3
           },
           {
             "key": "launch_tower_loot",
             "name": "Launch Tower Loot",
             "votes": 1,
-            "percent": 1.4
+            "percent": 1.3
           },
           {
             "key": "locked_gate",
             "name": "Locked Gate",
             "votes": 1,
-            "percent": 1.4
+            "percent": 1.3
           },
           {
             "key": "lush_blooms",
             "name": "Lush Blooms",
             "votes": 1,
-            "percent": 1.4
+            "percent": 1.3
           },
           {
             "key": "night_raid",
             "name": "Night Raid",
             "votes": 1,
-            "percent": 1.4
+            "percent": 1.3
           },
           {
             "key": "prospecting_probes",
             "name": "Prospecting Probes",
             "votes": 1,
-            "percent": 1.4
+            "percent": 1.3
           },
           {
             "key": "uncovered_caches",
             "name": "Uncovered Caches",
             "votes": 1,
-            "percent": 1.4
+            "percent": 1.3
           }
         ]
       }
@@ -54310,9 +54364,9 @@
     "rocketeer-part": {
       "itemId": "rocketeer-part",
       "available": true,
-      "totalVotes": 116,
+      "totalVotes": 117,
       "totals": {
-        "container": 22,
+        "container": 23,
         "map": 33,
         "event": 61
       },
@@ -54320,8 +54374,8 @@
         "container": {
           "key": "arc_husk",
           "name": "Arc Husk",
-          "votes": 15,
-          "percent": 68.2
+          "votes": 16,
+          "percent": 69.6
         },
         "map": {
           "key": "dam",
@@ -54341,20 +54395,20 @@
           {
             "key": "arc_husk",
             "name": "Arc Husk",
-            "votes": 15,
-            "percent": 68.2
+            "votes": 16,
+            "percent": 69.6
           },
           {
             "key": "arc_courier",
             "name": "Arc Courier",
             "votes": 4,
-            "percent": 18.2
+            "percent": 17.4
           },
           {
             "key": "baron_husk",
             "name": "Baron Husk",
             "votes": 3,
-            "percent": 13.6
+            "percent": 13
           }
         ],
         "map": [
@@ -55874,10 +55928,10 @@
     "rusted-gear": {
       "itemId": "rusted-gear",
       "available": true,
-      "totalVotes": 209,
+      "totalVotes": 211,
       "totals": {
-        "container": 114,
-        "map": 72,
+        "container": 115,
+        "map": 73,
         "event": 23
       },
       "top": {
@@ -55885,13 +55939,13 @@
           "key": "car",
           "name": "Cars",
           "votes": 66,
-          "percent": 57.9
+          "percent": 57.4
         },
         "map": {
           "key": "dam",
           "name": "Dam Battlegrounds",
           "votes": 38,
-          "percent": 52.8
+          "percent": 52.1
         },
         "event": {
           "key": "night_raid",
@@ -55906,19 +55960,19 @@
             "key": "car",
             "name": "Cars",
             "votes": 66,
-            "percent": 57.9
+            "percent": 57.4
           },
           {
             "key": "breachable_container",
             "name": "Breachable Container",
             "votes": 36,
-            "percent": 31.6
+            "percent": 31.3
           },
           {
             "key": "base_container",
             "name": "Container",
-            "votes": 11,
-            "percent": 9.6
+            "votes": 12,
+            "percent": 10.4
           },
           {
             "key": "arc_courier",
@@ -55932,31 +55986,37 @@
             "key": "dam",
             "name": "Dam Battlegrounds",
             "votes": 38,
-            "percent": 52.8
+            "percent": 52.1
           },
           {
             "key": "buried-city",
             "name": "Buried City",
             "votes": 12,
-            "percent": 16.7
+            "percent": 16.4
           },
           {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 9,
-            "percent": 12.5
+            "percent": 12.3
           },
           {
             "key": "stella-montis",
             "name": "Stella Montis",
             "votes": 9,
-            "percent": 12.5
+            "percent": 12.3
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
             "votes": 3,
-            "percent": 4.2
+            "percent": 4.1
+          },
+          {
+            "key": "pendola-pass",
+            "name": "Pendola Pass",
+            "votes": 1,
+            "percent": 1.4
           },
           {
             "key": "riven-tides",
@@ -56974,24 +57034,24 @@
     "sensors-recipe": {
       "itemId": "sensors-recipe",
       "available": true,
-      "totalVotes": 63,
+      "totalVotes": 65,
       "totals": {
-        "container": 20,
-        "map": 25,
+        "container": 21,
+        "map": 26,
         "event": 18
       },
       "top": {
         "container": {
           "key": "breachable_container",
           "name": "Breachable Container",
-          "votes": 12,
-          "percent": 60
+          "votes": 13,
+          "percent": 61.9
         },
         "map": {
           "key": "dam",
           "name": "Dam Battlegrounds",
           "votes": 9,
-          "percent": 36
+          "percent": 34.6
         },
         "event": {
           "key": "cold_snap",
@@ -57005,32 +57065,32 @@
           {
             "key": "breachable_container",
             "name": "Breachable Container",
-            "votes": 12,
-            "percent": 60
+            "votes": 13,
+            "percent": 61.9
           },
           {
             "key": "locker",
             "name": "Lockers",
             "votes": 4,
-            "percent": 20
+            "percent": 19
           },
           {
             "key": "security_breach",
             "name": "Security Breach",
             "votes": 2,
-            "percent": 10
+            "percent": 9.5
           },
           {
             "key": "android",
             "name": "Android",
             "votes": 1,
-            "percent": 5
+            "percent": 4.8
           },
           {
             "key": "bag",
             "name": "Bags",
             "votes": 1,
-            "percent": 5
+            "percent": 4.8
           }
         ],
         "map": [
@@ -57038,37 +57098,43 @@
             "key": "dam",
             "name": "Dam Battlegrounds",
             "votes": 9,
-            "percent": 36
+            "percent": 34.6
           },
           {
             "key": "stella-montis",
             "name": "Stella Montis",
             "votes": 6,
-            "percent": 24
+            "percent": 23.1
           },
           {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 3,
-            "percent": 12
+            "percent": 11.5
           },
           {
             "key": "buried-city",
             "name": "Buried City",
             "votes": 3,
-            "percent": 12
+            "percent": 11.5
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
             "votes": 3,
-            "percent": 12
+            "percent": 11.5
+          },
+          {
+            "key": "pendola-pass",
+            "name": "Pendola Pass",
+            "votes": 1,
+            "percent": 3.8
           },
           {
             "key": "riven-tides",
             "name": "Riven Tides",
             "votes": 1,
-            "percent": 4
+            "percent": 3.8
           }
         ],
         "event": [
@@ -58230,30 +58296,30 @@
     "shotgun-choke-iii": {
       "itemId": "shotgun-choke-iii-recipe",
       "available": true,
-      "totalVotes": 100,
+      "totalVotes": 103,
       "totals": {
-        "container": 28,
-        "map": 40,
-        "event": 32
+        "container": 29,
+        "map": 41,
+        "event": 33
       },
       "top": {
         "container": {
           "key": "base_container",
           "name": "Container",
-          "votes": 15,
-          "percent": 53.6
+          "votes": 16,
+          "percent": 55.2
         },
         "map": {
           "key": "dam",
           "name": "Dam Battlegrounds",
           "votes": 16,
-          "percent": 40
+          "percent": 39
         },
         "event": {
           "key": "electromagnetic_storm",
           "name": "Electromagnetic Storm",
           "votes": 12,
-          "percent": 37.5
+          "percent": 36.4
         }
       },
       "groups": {
@@ -58261,32 +58327,32 @@
           {
             "key": "base_container",
             "name": "Container",
-            "votes": 15,
-            "percent": 53.6
+            "votes": 16,
+            "percent": 55.2
           },
           {
             "key": "locker",
             "name": "Lockers",
             "votes": 6,
-            "percent": 21.4
+            "percent": 20.7
           },
           {
             "key": "box",
             "name": "Boxes",
             "votes": 3,
-            "percent": 10.7
+            "percent": 10.3
           },
           {
             "key": "breachable_container",
             "name": "Breachable Container",
             "votes": 3,
-            "percent": 10.7
+            "percent": 10.3
           },
           {
             "key": "arc_courier",
             "name": "Arc Courier",
             "votes": 1,
-            "percent": 3.6
+            "percent": 3.4
           }
         ],
         "map": [
@@ -58294,31 +58360,31 @@
             "key": "dam",
             "name": "Dam Battlegrounds",
             "votes": 16,
-            "percent": 40
+            "percent": 39
           },
           {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 11,
-            "percent": 27.5
+            "percent": 26.8
+          },
+          {
+            "key": "spaceport",
+            "name": "The Spaceport",
+            "votes": 7,
+            "percent": 17.1
           },
           {
             "key": "buried-city",
             "name": "Buried City",
             "votes": 6,
-            "percent": 15
-          },
-          {
-            "key": "spaceport",
-            "name": "The Spaceport",
-            "votes": 6,
-            "percent": 15
+            "percent": 14.6
           },
           {
             "key": "stella-montis",
             "name": "Stella Montis",
             "votes": 1,
-            "percent": 2.5
+            "percent": 2.4
           }
         ],
         "event": [
@@ -58326,37 +58392,37 @@
             "key": "electromagnetic_storm",
             "name": "Electromagnetic Storm",
             "votes": 12,
-            "percent": 37.5
+            "percent": 36.4
           },
           {
             "key": "cold_snap",
             "name": "Cold Snap",
-            "votes": 7,
-            "percent": 21.9
+            "votes": 8,
+            "percent": 24.2
           },
           {
             "key": "hurricane",
             "name": "Hurricane",
             "votes": 6,
-            "percent": 18.8
+            "percent": 18.2
           },
           {
             "key": "night_raid",
             "name": "Night Raid",
             "votes": 3,
-            "percent": 9.4
+            "percent": 9.1
           },
           {
             "key": "hidden_bunker",
             "name": "Hidden Bunker",
             "votes": 2,
-            "percent": 6.3
+            "percent": 6.1
           },
           {
             "key": "locked_gate",
             "name": "Locked Gate",
             "votes": 2,
-            "percent": 6.3
+            "percent": 6.1
           }
         ]
       }
@@ -58486,9 +58552,9 @@
     "showstopper": {
       "itemId": "showstopper-blueprint",
       "available": true,
-      "totalVotes": 106,
+      "totalVotes": 107,
       "totals": {
-        "container": 41,
+        "container": 42,
         "map": 39,
         "event": 26
       },
@@ -58496,8 +58562,8 @@
         "container": {
           "key": "breachable_container",
           "name": "Breachable Container",
-          "votes": 17,
-          "percent": 41.5
+          "votes": 18,
+          "percent": 42.9
         },
         "map": {
           "key": "dam",
@@ -58517,32 +58583,32 @@
           {
             "key": "breachable_container",
             "name": "Breachable Container",
-            "votes": 17,
-            "percent": 41.5
+            "votes": 18,
+            "percent": 42.9
           },
           {
             "key": "locker",
             "name": "Lockers",
             "votes": 10,
-            "percent": 24.4
+            "percent": 23.8
           },
           {
             "key": "base_container",
             "name": "Container",
             "votes": 9,
-            "percent": 22
+            "percent": 21.4
           },
           {
             "key": "arc_probe",
             "name": "Arc Probe",
             "votes": 2,
-            "percent": 4.9
+            "percent": 4.8
           },
           {
             "key": "utility_crate",
             "name": "Grenade Tube",
             "votes": 2,
-            "percent": 4.9
+            "percent": 4.8
           },
           {
             "key": "car",
@@ -59054,30 +59120,30 @@
     "silencer-iii": {
       "itemId": "silencer-iii",
       "available": true,
-      "totalVotes": 80,
+      "totalVotes": 83,
       "totals": {
-        "container": 23,
-        "map": 32,
-        "event": 25
+        "container": 24,
+        "map": 33,
+        "event": 26
       },
       "top": {
         "container": {
           "key": "base_container",
           "name": "Container",
-          "votes": 18,
-          "percent": 78.3
+          "votes": 19,
+          "percent": 79.2
         },
         "map": {
           "key": "buried-city",
           "name": "Buried City",
-          "votes": 16,
-          "percent": 50
+          "votes": 17,
+          "percent": 51.5
         },
         "event": {
           "key": "night_raid",
           "name": "Night Raid",
-          "votes": 8,
-          "percent": 32
+          "votes": 9,
+          "percent": 34.6
         }
       },
       "groups": {
@@ -59085,102 +59151,102 @@
           {
             "key": "base_container",
             "name": "Container",
-            "votes": 18,
-            "percent": 78.3
+            "votes": 19,
+            "percent": 79.2
           },
           {
             "key": "breachable_container",
             "name": "Breachable Container",
             "votes": 5,
-            "percent": 21.7
+            "percent": 20.8
           }
         ],
         "map": [
           {
             "key": "buried-city",
             "name": "Buried City",
-            "votes": 16,
-            "percent": 50
+            "votes": 17,
+            "percent": 51.5
           },
           {
             "key": "dam",
             "name": "Dam Battlegrounds",
             "votes": 8,
-            "percent": 25
+            "percent": 24.2
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
             "votes": 3,
-            "percent": 9.4
+            "percent": 9.1
           },
           {
             "key": "riven-tides",
             "name": "Riven Tides",
             "votes": 2,
-            "percent": 6.3
+            "percent": 6.1
           },
           {
             "key": "stella-montis",
             "name": "Stella Montis",
             "votes": 2,
-            "percent": 6.3
+            "percent": 6.1
           },
           {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 1,
-            "percent": 3.1
+            "percent": 3
           }
         ],
         "event": [
           {
             "key": "night_raid",
             "name": "Night Raid",
-            "votes": 8,
-            "percent": 32
+            "votes": 9,
+            "percent": 34.6
           },
           {
             "key": "cold_snap",
             "name": "Cold Snap",
             "votes": 6,
-            "percent": 24
+            "percent": 23.1
           },
           {
             "key": "hurricane",
             "name": "Hurricane",
             "votes": 5,
-            "percent": 20
+            "percent": 19.2
           },
           {
             "key": "beachcombing",
             "name": "Beachcombing",
             "votes": 2,
-            "percent": 8
+            "percent": 7.7
           },
           {
             "key": "bird_city",
             "name": "Bird City",
             "votes": 1,
-            "percent": 4
+            "percent": 3.8
           },
           {
             "key": "day_raid",
             "name": "Day Raid (Standard)",
             "votes": 1,
-            "percent": 4
+            "percent": 3.8
           },
           {
             "key": "husk_graveyard",
             "name": "Husk Graveyard",
             "votes": 1,
-            "percent": 4
+            "percent": 3.8
           },
           {
             "key": "prospecting_probes",
             "name": "Prospecting Probes",
             "votes": 1,
-            "percent": 4
+            "percent": 3.8
           }
         ]
       }
@@ -60412,30 +60478,30 @@
     "snap-hook": {
       "itemId": "snap-hook-recipe",
       "available": true,
-      "totalVotes": 992,
+      "totalVotes": 995,
       "totals": {
-        "container": 351,
-        "map": 340,
-        "event": 301
+        "container": 352,
+        "map": 341,
+        "event": 302
       },
       "top": {
         "container": {
           "key": "base_container",
           "name": "Container",
-          "votes": 179,
-          "percent": 51
+          "votes": 180,
+          "percent": 51.1
         },
         "map": {
           "key": "dam",
           "name": "Dam Battlegrounds",
-          "votes": 200,
-          "percent": 58.8
+          "votes": 201,
+          "percent": 58.9
         },
         "event": {
           "key": "electromagnetic_storm",
           "name": "Electromagnetic Storm",
-          "votes": 261,
-          "percent": 86.7
+          "votes": 262,
+          "percent": 86.8
         }
       },
       "groups": {
@@ -60443,8 +60509,8 @@
           {
             "key": "base_container",
             "name": "Container",
-            "votes": 179,
-            "percent": 51
+            "votes": 180,
+            "percent": 51.1
           },
           {
             "key": "breachable_container",
@@ -60553,20 +60619,20 @@
           {
             "key": "dam",
             "name": "Dam Battlegrounds",
-            "votes": 200,
-            "percent": 58.8
+            "votes": 201,
+            "percent": 58.9
           },
           {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 69,
-            "percent": 20.3
+            "percent": 20.2
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
             "votes": 57,
-            "percent": 16.8
+            "percent": 16.7
           },
           {
             "key": "buried-city",
@@ -60591,8 +60657,8 @@
           {
             "key": "electromagnetic_storm",
             "name": "Electromagnetic Storm",
-            "votes": 261,
-            "percent": 86.7
+            "votes": 262,
+            "percent": 86.8
           },
           {
             "key": "night_raid",
@@ -62582,30 +62648,30 @@
     "stable-stock-iii": {
       "itemId": "stable-stock-iii-recipe",
       "available": true,
-      "totalVotes": 107,
+      "totalVotes": 110,
       "totals": {
-        "container": 35,
-        "map": 39,
-        "event": 33
+        "container": 36,
+        "map": 40,
+        "event": 34
       },
       "top": {
         "container": {
           "key": "base_container",
           "name": "Container",
-          "votes": 14,
-          "percent": 40
+          "votes": 15,
+          "percent": 41.7
         },
         "map": {
           "key": "dam",
           "name": "Dam Battlegrounds",
           "votes": 13,
-          "percent": 33.3
+          "percent": 32.5
         },
         "event": {
           "key": "cold_snap",
           "name": "Cold Snap",
           "votes": 11,
-          "percent": 33.3
+          "percent": 32.4
         }
       },
       "groups": {
@@ -62613,32 +62679,32 @@
           {
             "key": "base_container",
             "name": "Container",
-            "votes": 14,
-            "percent": 40
+            "votes": 15,
+            "percent": 41.7
           },
           {
             "key": "box",
             "name": "Boxes",
             "votes": 6,
-            "percent": 17.1
+            "percent": 16.7
           },
           {
             "key": "breachable_container",
             "name": "Breachable Container",
             "votes": 6,
-            "percent": 17.1
+            "percent": 16.7
           },
           {
             "key": "locker",
             "name": "Lockers",
             "votes": 6,
-            "percent": 17.1
+            "percent": 16.7
           },
           {
             "key": "ammo_crate",
             "name": "Ammo Crate",
             "votes": 3,
-            "percent": 8.6
+            "percent": 8.3
           }
         ],
         "map": [
@@ -62646,31 +62712,31 @@
             "key": "dam",
             "name": "Dam Battlegrounds",
             "votes": 13,
-            "percent": 33.3
+            "percent": 32.5
+          },
+          {
+            "key": "blue-gate",
+            "name": "Blue Gate",
+            "votes": 10,
+            "percent": 25
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
             "votes": 10,
-            "percent": 25.6
-          },
-          {
-            "key": "blue-gate",
-            "name": "Blue Gate",
-            "votes": 9,
-            "percent": 23.1
+            "percent": 25
           },
           {
             "key": "buried-city",
             "name": "Buried City",
             "votes": 6,
-            "percent": 15.4
+            "percent": 15
           },
           {
             "key": "riven-tides",
             "name": "Riven Tides",
             "votes": 1,
-            "percent": 2.6
+            "percent": 2.5
           }
         ],
         "event": [
@@ -62678,37 +62744,37 @@
             "key": "cold_snap",
             "name": "Cold Snap",
             "votes": 11,
-            "percent": 33.3
+            "percent": 32.4
           },
           {
             "key": "electromagnetic_storm",
             "name": "Electromagnetic Storm",
             "votes": 10,
-            "percent": 30.3
+            "percent": 29.4
           },
           {
             "key": "night_raid",
             "name": "Night Raid",
-            "votes": 7,
-            "percent": 21.2
+            "votes": 8,
+            "percent": 23.5
           },
           {
             "key": "hurricane",
             "name": "Hurricane",
             "votes": 2,
-            "percent": 6.1
+            "percent": 5.9
           },
           {
             "key": "locked_gate",
             "name": "Locked Gate",
             "votes": 2,
-            "percent": 6.1
+            "percent": 5.9
           },
           {
             "key": "close_scrutiny",
             "name": "Close Scrutiny",
             "votes": 1,
-            "percent": 3
+            "percent": 2.9
           }
         ]
       }
@@ -62882,10 +62948,10 @@
     "steel-cable": {
       "itemId": "steel-cable",
       "available": true,
-      "totalVotes": 28,
+      "totalVotes": 29,
       "totals": {
         "container": 15,
-        "map": 9,
+        "map": 10,
         "event": 4
       },
       "top": {
@@ -62898,8 +62964,8 @@
         "map": {
           "key": "pendola-pass",
           "name": "Pendola Pass",
-          "votes": 8,
-          "percent": 88.9
+          "votes": 9,
+          "percent": 90
         },
         "event": {
           "key": "day_raid",
@@ -62963,14 +63029,14 @@
           {
             "key": "pendola-pass",
             "name": "Pendola Pass",
-            "votes": 8,
-            "percent": 88.9
+            "votes": 9,
+            "percent": 90
           },
           {
             "key": "stella-montis",
             "name": "Stella Montis",
             "votes": 1,
-            "percent": 11.1
+            "percent": 10
           }
         ],
         "event": [
@@ -67388,30 +67454,30 @@
     "tagging-grenade": {
       "itemId": "tagging-grenade-recipe",
       "available": true,
-      "totalVotes": 85,
+      "totalVotes": 89,
       "totals": {
-        "container": 43,
-        "map": 26,
-        "event": 16
+        "container": 44,
+        "map": 28,
+        "event": 17
       },
       "top": {
         "container": {
           "key": "base_container",
           "name": "Container",
           "votes": 14,
-          "percent": 32.6
+          "percent": 31.8
         },
         "map": {
           "key": "stella-montis",
           "name": "Stella Montis",
-          "votes": 9,
-          "percent": 34.6
+          "votes": 10,
+          "percent": 35.7
         },
         "event": {
           "key": "night_raid",
           "name": "Night Raid",
-          "votes": 6,
-          "percent": 37.5
+          "votes": 7,
+          "percent": 41.2
         }
       },
       "groups": {
@@ -67420,61 +67486,61 @@
             "key": "base_container",
             "name": "Container",
             "votes": 14,
-            "percent": 32.6
+            "percent": 31.8
           },
           {
             "key": "breachable_container",
             "name": "Breachable Container",
-            "votes": 9,
-            "percent": 20.9
+            "votes": 10,
+            "percent": 22.7
           },
           {
             "key": "android",
             "name": "Android",
             "votes": 4,
-            "percent": 9.3
+            "percent": 9.1
           },
           {
             "key": "ammo_crate",
             "name": "Ammo Crate",
             "votes": 3,
-            "percent": 7
+            "percent": 6.8
           },
           {
             "key": "arc_courier",
             "name": "Arc Courier",
             "votes": 2,
-            "percent": 4.7
+            "percent": 4.5
           },
           {
             "key": "arc_husk",
             "name": "Arc Husk",
             "votes": 2,
-            "percent": 4.7
+            "percent": 4.5
           },
           {
             "key": "arc_probe",
             "name": "Arc Probe",
             "votes": 2,
-            "percent": 4.7
+            "percent": 4.5
           },
           {
             "key": "bag",
             "name": "Bags",
             "votes": 2,
-            "percent": 4.7
+            "percent": 4.5
           },
           {
             "key": "baron_husk",
             "name": "Baron Husk",
             "votes": 2,
-            "percent": 4.7
+            "percent": 4.5
           },
           {
             "key": "box",
             "name": "Boxes",
             "votes": 2,
-            "percent": 4.7
+            "percent": 4.5
           },
           {
             "key": "locker",
@@ -67487,52 +67553,52 @@
           {
             "key": "stella-montis",
             "name": "Stella Montis",
-            "votes": 9,
-            "percent": 34.6
+            "votes": 10,
+            "percent": 35.7
+          },
+          {
+            "key": "dam",
+            "name": "Dam Battlegrounds",
+            "votes": 7,
+            "percent": 25
           },
           {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 6,
-            "percent": 23.1
-          },
-          {
-            "key": "dam",
-            "name": "Dam Battlegrounds",
-            "votes": 6,
-            "percent": 23.1
+            "percent": 21.4
           },
           {
             "key": "spaceport",
             "name": "The Spaceport",
             "votes": 5,
-            "percent": 19.2
+            "percent": 17.9
           }
         ],
         "event": [
           {
             "key": "night_raid",
             "name": "Night Raid",
-            "votes": 6,
-            "percent": 37.5
+            "votes": 7,
+            "percent": 41.2
           },
           {
             "key": "cold_snap",
             "name": "Cold Snap",
             "votes": 4,
-            "percent": 25
+            "percent": 23.5
           },
           {
             "key": "electromagnetic_storm",
             "name": "Electromagnetic Storm",
             "votes": 4,
-            "percent": 25
+            "percent": 23.5
           },
           {
             "key": "harvester",
             "name": "Harvester",
             "votes": 2,
-            "percent": 12.5
+            "percent": 11.8
           }
         ]
       }
@@ -67892,9 +67958,9 @@
     "tempest": {
       "itemId": "tempest-i-recipe",
       "available": true,
-      "totalVotes": 1954,
+      "totalVotes": 1955,
       "totals": {
-        "container": 681,
+        "container": 682,
         "map": 714,
         "event": 559
       },
@@ -67902,8 +67968,8 @@
         "container": {
           "key": "base_container",
           "name": "Container",
-          "votes": 421,
-          "percent": 61.8
+          "votes": 422,
+          "percent": 61.9
         },
         "map": {
           "key": "buried-city",
@@ -67923,20 +67989,20 @@
           {
             "key": "base_container",
             "name": "Container",
-            "votes": 421,
-            "percent": 61.8
+            "votes": 422,
+            "percent": 61.9
           },
           {
             "key": "raider_cache",
             "name": "Raider Cache",
             "votes": 125,
-            "percent": 18.4
+            "percent": 18.3
           },
           {
             "key": "bag",
             "name": "Bags",
             "votes": 46,
-            "percent": 6.8
+            "percent": 6.7
           },
           {
             "key": "locker",
@@ -70142,24 +70208,24 @@
     "turbine-compressor": {
       "itemId": "turbine-compressor",
       "available": true,
-      "totalVotes": 120,
+      "totalVotes": 118,
       "totals": {
-        "container": 57,
-        "map": 38,
+        "container": 56,
+        "map": 37,
         "event": 25
       },
       "top": {
         "container": {
           "key": "arc_courier",
           "name": "Arc Courier",
-          "votes": 45,
-          "percent": 78.9
+          "votes": 44,
+          "percent": 78.6
         },
         "map": {
           "key": "spaceport",
           "name": "The Spaceport",
-          "votes": 12,
-          "percent": 31.6
+          "votes": 11,
+          "percent": 29.7
         },
         "event": {
           "key": "electromagnetic_storm",
@@ -70173,20 +70239,20 @@
           {
             "key": "arc_courier",
             "name": "Arc Courier",
-            "votes": 45,
-            "percent": 78.9
+            "votes": 44,
+            "percent": 78.6
           },
           {
             "key": "arc_husk",
             "name": "Arc Husk",
             "votes": 6,
-            "percent": 10.5
+            "percent": 10.7
           },
           {
             "key": "arc_probe",
             "name": "Arc Probe",
             "votes": 3,
-            "percent": 5.3
+            "percent": 5.4
           },
           {
             "key": "android",
@@ -70211,32 +70277,32 @@
           {
             "key": "spaceport",
             "name": "The Spaceport",
-            "votes": 12,
-            "percent": 31.6
+            "votes": 11,
+            "percent": 29.7
           },
           {
             "key": "riven-tides",
             "name": "Riven Tides",
             "votes": 10,
-            "percent": 26.3
+            "percent": 27
           },
           {
             "key": "dam",
             "name": "Dam Battlegrounds",
             "votes": 7,
-            "percent": 18.4
+            "percent": 18.9
           },
           {
             "key": "buried-city",
             "name": "Buried City",
             "votes": 5,
-            "percent": 13.2
+            "percent": 13.5
           },
           {
             "key": "blue-gate",
             "name": "Blue Gate",
             "votes": 4,
-            "percent": 10.5
+            "percent": 10.8
           }
         ],
         "event": [
@@ -72650,11 +72716,11 @@
     "vulcano": {
       "itemId": "vulcano-blueprint",
       "available": true,
-      "totalVotes": 509,
+      "totalVotes": 510,
       "totals": {
         "container": 215,
         "map": 163,
-        "event": 131
+        "event": 132
       },
       "top": {
         "container": {
@@ -72673,7 +72739,7 @@
           "key": "hidden_bunker",
           "name": "Hidden Bunker",
           "votes": 71,
-          "percent": 54.2
+          "percent": 53.8
         }
       },
       "groups": {
@@ -72818,13 +72884,13 @@
             "key": "hidden_bunker",
             "name": "Hidden Bunker",
             "votes": 71,
-            "percent": 54.2
+            "percent": 53.8
           },
           {
             "key": "hurricane",
             "name": "Hurricane",
-            "votes": 52,
-            "percent": 39.7
+            "votes": 53,
+            "percent": 40.2
           },
           {
             "key": "night_raid",
