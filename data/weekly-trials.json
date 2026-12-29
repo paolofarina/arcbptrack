@@ -1,95 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T06:17:18.215647+00:00",
+  "generatedAt": "2026-12-29T19:33:52.735529+00:00",
   "source": {
     "provider": "MetaForge",
     "endpoint": "https://metaforge.app/api/arc-raiders/weekly-trials"
   },
   "current": [
-    {
-      "id": "weekly-trial:S94Jmt9I:161810700:939258325",
-      "trialId": "S94Jmt9I",
-      "name": "Damage ARC using Anvil",
-      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/damage-arc-using-anvil.webp",
-      "localImage": "assets/weekly-trials/S94Jmt9I.webp",
-      "guideLink": "https://metaforge.app/arc-raiders/damage-arc-using-anvil",
-      "multiplier": 3,
-      "type": "Damage",
-      "mapNames": [],
-      "mapCondition": null,
-      "maps": [],
-      "windowStart": 1797940800,
-      "windowEnd": 1798538400
-    },
-    {
-      "id": "weekly-trial:wDPbSJsW:661275240:939258325",
-      "trialId": "wDPbSJsW",
-      "name": "Damage ARC while riding a flying ARC",
-      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/damage-arc-while-riding-a-flying-arc.webp",
-      "localImage": "assets/weekly-trials/wDPbSJsW.webp",
-      "guideLink": "https://metaforge.app/arc-raiders/damage-arc-while-riding-a-flying-arc",
-      "multiplier": 2,
-      "type": "DamageWhileStandingOnArc",
-      "mapNames": [],
-      "mapCondition": null,
-      "maps": [],
-      "windowStart": 1797940800,
-      "windowEnd": 1798538400
-    },
-    {
-      "id": "weekly-trial:6WoJFbh2:350916637:939258325",
-      "trialId": "6WoJFbh2",
-      "name": "Loot ARC enemies",
-      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/loot_arc.webp",
-      "localImage": "assets/weekly-trials/6WoJFbh2.webp",
-      "guideLink": "https://metaforge.app/arc-raiders/loot-arc-enemies",
-      "multiplier": 120,
-      "type": "Interact",
-      "mapNames": [],
-      "mapCondition": null,
-      "maps": [],
-      "windowStart": 1797940800,
-      "windowEnd": 1798538400
-    },
-    {
-      "id": "weekly-trial:5G6NEd6J:862412459:939258325",
-      "trialId": "5G6NEd6J",
-      "name": "Open containers in the Hospital",
-      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/open-containers-in-the-hospital.webp",
-      "localImage": "assets/weekly-trials/5G6NEd6J.webp",
-      "guideLink": "https://metaforge.app/arc-raiders/open-containers-in-the-hospital",
-      "multiplier": 200,
-      "type": "Interact",
-      "mapNames": [
-        "Buried City"
-      ],
-      "mapCondition": null,
-      "maps": [
-        {
-          "id": "buried-city",
-          "name": "Buried City"
-        }
-      ],
-      "windowStart": 1797940800,
-      "windowEnd": 1798538400
-    },
-    {
-      "id": "weekly-trial:k1o9Nl2c:779926040:939258325",
-      "trialId": "k1o9Nl2c",
-      "name": "Throw Snowballs at Flying ARC",
-      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/throw-snowballs-at-flying-arc.webp",
-      "localImage": "assets/weekly-trials/k1o9Nl2c.webp",
-      "guideLink": "https://metaforge.app/arc-raiders/throw-snowballs-at-flying-arc",
-      "multiplier": 200,
-      "type": "DamageInstance",
-      "mapNames": [],
-      "mapCondition": null,
-      "maps": [],
-      "windowStart": 1797940800,
-      "windowEnd": 1798538400
-    }
-  ],
-  "upcoming": [
     {
       "id": "weekly-trial:lbBhYkuo:316800189:220428511",
       "trialId": "lbBhYkuo",
@@ -171,6 +87,90 @@
       "maps": [],
       "windowStart": 1798545600,
       "windowEnd": 1799143200
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "weekly-trial:bR7iQo8B:570405884:990204310",
+      "trialId": "bR7iQo8B",
+      "name": "Damage ARC using Heavy Ammo Weapons",
+      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/damage-arc-using-heavy-ammo-weapons.webp",
+      "localImage": "assets/weekly-trials/bR7iQo8B.webp",
+      "guideLink": "https://metaforge.app/arc-raiders/damage-arc-using-heavy-ammo-weapons",
+      "multiplier": 1.5,
+      "type": "Damage",
+      "mapNames": [],
+      "mapCondition": null,
+      "maps": [],
+      "windowStart": 1799150400,
+      "windowEnd": 1799748000
+    },
+    {
+      "id": "weekly-trial:eXBHSppl:701640007:990204310",
+      "trialId": "eXBHSppl",
+      "name": "Damage ARC using Rascal",
+      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/damage-arc-using-rascal-v2.webp",
+      "localImage": "assets/weekly-trials/eXBHSppl.webp",
+      "guideLink": "",
+      "multiplier": 1,
+      "type": "Damage",
+      "mapNames": [],
+      "mapCondition": null,
+      "maps": [],
+      "windowStart": 1799150400,
+      "windowEnd": 1799748000
+    },
+    {
+      "id": "weekly-trial:RXjsoZ5Z:630631226:990204310",
+      "trialId": "RXjsoZ5Z",
+      "name": "Destroy ARC thrusters",
+      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/destroy-arc-thrusters-v2.webp",
+      "localImage": "assets/weekly-trials/RXjsoZ5Z.webp",
+      "guideLink": "",
+      "multiplier": 200,
+      "type": "DestroyConstructablePart",
+      "mapNames": [],
+      "mapCondition": null,
+      "maps": [],
+      "windowStart": 1799150400,
+      "windowEnd": 1799748000
+    },
+    {
+      "id": "weekly-trial:r47nbay7:722581166:990204310",
+      "trialId": "r47nbay7",
+      "name": "Open containers inside the traffic tunnels",
+      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/open-containers-inside-the-traffic-tunnels-on-the-blue-gate.webp",
+      "localImage": "assets/weekly-trials/r47nbay7.webp",
+      "guideLink": "",
+      "multiplier": 100,
+      "type": "Interact",
+      "mapNames": [
+        "The Blue Gate"
+      ],
+      "mapCondition": null,
+      "maps": [
+        {
+          "id": "the-blue-gate",
+          "name": "The Blue Gate"
+        }
+      ],
+      "windowStart": 1799150400,
+      "windowEnd": 1799748000
+    },
+    {
+      "id": "weekly-trial:Kuj7NPjS:572743045:990204310",
+      "trialId": "Kuj7NPjS",
+      "name": "Search Candleberry Bushes",
+      "image": "https://static.metaforge.app/arc-raiders/weekly-trials/search-candleberry-bushes.webp",
+      "localImage": "assets/weekly-trials/Kuj7NPjS.webp",
+      "guideLink": "https://metaforge.app/arc-raiders/search-candleberry-bushes",
+      "multiplier": 500,
+      "type": "Interact",
+      "mapNames": [],
+      "mapCondition": null,
+      "maps": [],
+      "windowStart": 1799150400,
+      "windowEnd": 1799748000
     }
   ]
 }
